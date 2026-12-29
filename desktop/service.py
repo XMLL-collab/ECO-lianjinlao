@@ -1,4 +1,4 @@
-"""Desktop adapter. Credentials stay in memory and never enter report data."""
+"""Desktop adapter. Credentials are excluded from report data."""
 
 import sys
 import re
@@ -14,7 +14,7 @@ from eco_quotes import make_client
 from live import collect
 from report import page
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 SORT = {"收益率优先": "roi", "期望差额优先": "profit", "亏损概率最低": "risk", "成本最低": "cost"}
 DEFAULTS = {"pink": ["蛇噬", "反冲"], "gold": ["死手", "二代", "三代", "猎杀", "鲍伊"]}
 STAGES = {

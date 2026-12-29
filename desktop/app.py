@@ -38,6 +38,7 @@ from design import (
     NAVY,
 )
 import service as api
+from vault import CredentialStore, VaultError
 
 
 def packrow(parent, top=0, bottom=0):
@@ -164,8 +165,10 @@ class PoolPicker(tk.Toplevel):
 
 
 class App:
-    def __init__(self, root):
+    def __init__(self, root, store=None):
         self.root = root
+        self.store = store if store is not None else CredentialStore()
+        self.has_saved = False
         root.title("ECO 炼金佬    /    CS2 自动配炉")
         root.configure(bg=BASE)
         w, h = root.winfo_screenwidth(), root.winfo_screenheight()
@@ -196,6 +199,9 @@ class App:
         self.limit = tk.StringVar(value="0.14999")
         self.sidebar()
         self.content()
+        self.restore_auth()
+        self.partner.trace_add("write", self.auth_edited)
+        self.private.trace_add("write", self.auth_edited)
         self.set_mode("pink")
         self.root.protocol("WM_DELETE_WINDOW", self.close)
         self.poll_timer = self.root.after(100, self.poll)
@@ -272,7 +278,7 @@ class App:
         divider(form, "#2d455b")
         account = packrow(form, 13, 6)
         label(account, "ECO 开放平台", 15, PAPER, True).pack(side="left")
-        button(account, "清空", self.clear, "link", 12, 23).pack(side="right")
+        button(account, "清空输入", self.clear, "link", 12, 23).pack(side="right")
         label(form, "Partner ID", 13, S_TEXT).pack(fill="x", pady=(0, px(4)))
         self.id_entry = entry(form, self.partner)
         self.id_entry.pack(fill="x")
@@ -283,7 +289,16 @@ class App:
         self.key_entry = entry(form, self.private, True)
         self.key_entry.pack(fill="x")
         self.key_entry.input.bind("<<Paste>>", self.paste)
-        label(form, "私钥仅在本机签名，关闭窗口后不保留。", 12, S_TEXT).pack(fill="x", pady=(px(7), 0))
+        controls = packrow(form, 8)
+        controls.columnconfigure((0, 1), weight=1, uniform="auth")
+        self.save_btn = button(controls, "加密保存授权", self.save_auth, "nav", 13, 31)
+        self.save_btn.grid(row=0, column=0, sticky="ew", padx=(0, px(4)))
+        self.forget_btn = button(controls, "忘记授权", self.forget_auth, "nav", 13, 31)
+        self.forget_btn.grid(row=0, column=1, sticky="ew", padx=(px(4), 0))
+        self.auth_note = label(
+            form, "默认不保存。仅建议在个人电脑上保存。", 12, S_TEXT, wraplength=px(250), justify="left"
+        )
+        self.auth_note.pack(fill="x", pady=(px(6), 0))
         for w in form.winfo_children():
             self.bind_combo(w)
 
@@ -337,6 +352,58 @@ class App:
         self.pool_text.config(
             text="  ·  ".join(names[:5]) + (f"  等 {len(names)} 池" if len(names) > 5 else "")
         )
+
+    def restore_auth(self):
+        try:
+            saved = self.store.load()
+            if saved is None:
+                return
+            partner, secret = saved
+            api.credentials(partner, secret)
+        except (VaultError, api.UserError):
+            self.auth_note.config(text="无法读取本机授权，请重新填写并保存。", fg="#ffce9e")
+            return
+        self.partner.set(partner)
+        self.private.set(secret)
+        self.has_saved = True
+        self.auth_note.config(text="已从当前 Windows 账户载入授权。", fg=ACCENT)
+
+    def auth_edited(self, *_):
+        note = (
+            "本次修改未保存，重启后仍用原授权。"
+            if self.has_saved
+            else "尚未保存。仅建议在个人电脑上保存。"
+        )
+        self.auth_note.config(text=note, fg=S_TEXT)
+
+    def save_auth(self):
+        if self.running:
+            return
+        try:
+            partner = self.partner.get().strip()
+            secret = clean_key(self.private.get())
+            api.credentials(partner, secret)
+            self.store.save(partner, secret)
+        except api.UserError as exc:
+            self.auth_note.config(text="未保存。" + str(exc), fg="#ffce9e")
+            return
+        except VaultError:
+            self.auth_note.config(text="加密保存失败，请检查本机账户和目录权限。", fg="#ffce9e")
+            return
+        self.has_saved = True
+        self.auth_note.config(text="已加密保存，下次打开将自动填入。", fg=ACCENT)
+
+    def forget_auth(self):
+        if self.running:
+            return
+        try:
+            self.store.forget()
+        except VaultError:
+            self.auth_note.config(text="删除失败，请检查本机目录权限后重试。", fg="#ffce9e")
+            return
+        self.has_saved = False
+        self.clear()
+        self.auth_note.config(text="已清空输入并移除本机保存的授权。", fg=S_TEXT)
 
     def clear(self):
         self.partner.set("")
@@ -782,7 +849,7 @@ class App:
         self.root.destroy()
 
 
-def create():
+def create(store=None):
     if sys.platform == "win32":
         try:
             ctypes.windll.shcore.SetProcessDpiAwareness(1)
@@ -792,7 +859,7 @@ def create():
     root.withdraw()
     dpi = root.winfo_fpixels("1i") / 96
     ui.SCALE = max(0.81, min(dpi, root.winfo_screenwidth() / 1050, root.winfo_screenheight() / 790))
-    return App(root)
+    return App(root, store)
 
 
 def self_test():
@@ -807,29 +874,44 @@ def self_test():
     pem = test_key.private_bytes(
         serialization.Encoding.PEM, serialization.PrivateFormat.PKCS8, serialization.NoEncryption()
     )
-    api.credentials("demo", clean_key(pem.decode("ascii")))
-    app = create()
+    from tempfile import TemporaryDirectory
+
+    secret = clean_key(pem.decode("ascii"))
+    api.credentials("demo", secret)
+    with TemporaryDirectory() as tmp:
+        store = CredentialStore(Path(tmp) / "self-test.dpapi")
+        store.save("demo", secret)
+        app = create(store)
+        try:
+            if app.partner.get() != "demo" or app.private.get() != secret:
+                return 6
+            app.forget_auth()
+            if store.load() is not None or app.private.get() or app.partner.get():
+                return 7
+            return test_modes(app)
+        finally:
+            app.close()
+
+
+def test_modes(app):
     root = app.root
-    try:
-        for mode in ("pink", "gold"):
-            if mode == "gold":
-                app.set_mode(mode)
-            start = time.monotonic()
-            while True:
-                root.update()
-                if app.data and app.data["mode"] == mode and not app.running:
-                    break
-                if time.monotonic() - start > 15:
-                    return 2
-                time.sleep(0.03)
-            if not app.rows or not app.detail.get_children() or not app.choices.get_children():
-                return 3
-            app.switch("outcomes")
-            if not app.values or "ECO-lianjinlao" not in api.page(app.data):
-                return 4
-        return 0
-    finally:
-        app.close()
+    for mode in ("pink", "gold"):
+        if mode == "gold":
+            app.set_mode(mode)
+        start = time.monotonic()
+        while True:
+            root.update()
+            if app.data and app.data["mode"] == mode and not app.running:
+                break
+            if time.monotonic() - start > 15:
+                return 2
+            time.sleep(0.03)
+        if not app.rows or not app.detail.get_children() or not app.choices.get_children():
+            return 3
+        app.switch("outcomes")
+        if not app.values or "ECO-lianjinlao" not in api.page(app.data):
+            return 4
+    return 0
 
 
 if __name__ == "__main__":

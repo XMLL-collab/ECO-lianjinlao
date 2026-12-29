@@ -5,6 +5,7 @@ __pycache__/
 *.pem
 *.key
 *.p12
+*.dpapi
 *.sqlite*
 *.log
 *.html
