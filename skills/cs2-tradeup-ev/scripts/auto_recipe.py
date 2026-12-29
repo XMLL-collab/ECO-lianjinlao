@@ -13,7 +13,7 @@ from pathlib import Path
 
 from evaluate import bounds, evaluate, number, price
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parents[1]))
 GLOVES = ("死手", "二代", "三代")
 SIZES = {"gold": 5, "pink": 10}
 EXACT_LIMIT = 2000
@@ -177,7 +177,7 @@ def predict(items, counts, pools):
     return avg, branches
 
 
-def candidates(mode, ent, pools, budget=2000, mix=2, max_glove="0.14999", stats=None):
+def candidates(mode, ent, pools, budget=2000, mix=2, max_glove="0.14999", stats=None, check=None):
     budget = number(budget) * 100
     limit = Fraction(number(max_glove))
     if (
@@ -201,6 +201,8 @@ def candidates(mode, ent, pools, budget=2000, mix=2, max_glove="0.14999", stats=
     if stats is None:
         stats = Counter()
     for counts in allocations(mode, groups, pools, mix):
+        if check:
+            check()
         ways = math.prod(math.comb(len(groups[k]), n) for k, n in counts.items())
         if not ways:
             continue
@@ -266,7 +268,18 @@ def rank(rows, ent, table, fee, sort, stats):
 
 
 def solve(
-    mode, inputs, quotes, *, budget=2000, mix=2, max_glove=".14999", fee=0, sort="roi", top=5, count=1
+    mode,
+    inputs,
+    quotes,
+    *,
+    budget=2000,
+    mix=2,
+    max_glove=".14999",
+    fee=0,
+    sort="roi",
+    top=5,
+    count=1,
+    check=None,
 ):
     if not 1 <= count <= 20 or not 1 <= top <= 30:
         raise ValueError("Use count 1-20 and top 1-30")
@@ -277,7 +290,7 @@ def solve(
     plan = []
     alternatives = []
     for turn in range(count):
-        rows = candidates(mode, ent, pools, budget, mix, max_glove, source)
+        rows = candidates(mode, ent, pools, budget, mix, max_glove, source, check)
         ordered = rank(rows, ent, table, fee, sort, source)
         if not ordered:
             break

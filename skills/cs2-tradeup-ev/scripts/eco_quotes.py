@@ -17,13 +17,24 @@ def canonical(params):
     return "&".join(f"{k}={params[k]}" for k in keys if k != "Sign" and params[k] not in (None, ""))
 
 
-def make_client():
+def make_client(partner=None, key_data=None):
+    """Use the CLI environment or explicit in-memory credentials supplied by the desktop UI."""
     import requests
     from cryptography.hazmat.primitives import hashes, serialization
     from cryptography.hazmat.primitives.asymmetric import padding, rsa
 
-    partner = os.environ["ECO_PARTNER_ID"].strip()
-    key = serialization.load_pem_private_key(Path(os.environ["ECO_KEY_FILE"]).read_bytes(), None)
+    if partner is None and key_data is None:
+        partner = os.environ["ECO_PARTNER_ID"]
+        key_data = Path(os.environ["ECO_KEY_FILE"]).read_bytes()
+    if not partner or not key_data:
+        raise ValueError("Supply both partner ID and RSA key")
+    partner = partner.strip()
+    if b"-----BEGIN" in key_data:
+        key = serialization.load_pem_private_key(key_data.strip(), None)
+    else:
+        key = serialization.load_der_private_key(
+            base64.b64decode(b"".join(key_data.split()), validate=True), None
+        )
     if not partner or not isinstance(key, rsa.RSAPrivateKey):
         raise ValueError("Check ECO account settings")
 

@@ -24,17 +24,23 @@ def requests_for(skin, lo, hi):
             yield f"{skin['name']} ({level})", low, high
 
 
-def batch(fetch, tasks, label):
+def batch(fetch, tasks, label, notify=None):
     failures = []
     for j, (skin, market, low, high) in enumerate(tasks, 1):
-        print(f"{label} {j}/{len(tasks)} {market}", file=sys.stderr, flush=True)
+        if notify:
+            notify(label, j, len(tasks), market)
+        elif sys.stderr:
+            print(f"{label} {j}/{len(tasks)} {market}", file=sys.stderr, flush=True)
         if j > 1:
             time.sleep(0.35)
         try:
             book = lookup(fetch, market, low, high, 30, include_ids=True)
         except RuntimeError as exc:
             failures.append((market, str(exc)))
-            print(f"Skipped {market} ({exc})", file=sys.stderr)
+            if notify:
+                notify("skip", j, len(tasks), market)
+            elif sys.stderr:
+                print(f"Skipped {market} ({exc})", file=sys.stderr)
             if len(failures) == j == 3:
                 raise RuntimeError("First three markets failed. Check access and connection") from exc
             continue
@@ -44,7 +50,7 @@ def batch(fetch, tasks, label):
             if skin.get("no_float") and row["paint_index"] not in (None, 0, "0"):
                 continue
             yield skin, market, row, book["as_of_utc"]
-    if failures:
+    if failures and not notify and sys.stderr:
         print(f"{len(failures)} incomplete market(s) excluded", file=sys.stderr)
 
 
@@ -77,14 +83,14 @@ def input_record(skin, market, row, stamp):
     )
 
 
-def verify(fetch, groups, source, skins):
+def verify(fetch, groups, source, skins, notify=None):
     wanted = {i["id"] for x in groups for i in x["inputs"]}
     bands = defaultdict(set)
     for key in wanted:
         item = source[key]
         bands[item["name"]].add(tick(item["wear"]))
     confirmed = {}
-    for skin, market, row, stamp in batch(fetch, interval_tasks(skins, bands), "verify"):
+    for skin, market, row, stamp in batch(fetch, interval_tasks(skins, bands), "verify", notify):
         key = row["asset_id"]
         if key not in wanted:
             continue
@@ -94,7 +100,7 @@ def verify(fetch, groups, source, skins):
     return confirmed, wanted - confirmed.keys()
 
 
-def collect(fetch, mode, keys, config):
+def collect(fetch, mode, keys, config, *, notify=None, check=None):
     pools = catalog(mode)
     if not keys or set(keys) - pools.keys():
         raise ValueError("Unknown pool. Check --list")
@@ -118,7 +124,7 @@ def collect(fetch, mode, keys, config):
                 cap = max(D(".23"), s["min"] + D(".11"))
             tasks.extend((s, *t) for t in requests_for(s, D(0), cap))
     source = {}
-    for s, market, row, stamp in batch(fetch, tasks, "inputs"):
+    for s, market, row, stamp in batch(fetch, tasks, "inputs", notify):
         key = row["asset_id"]
         if key == "0":
             continue
@@ -135,23 +141,29 @@ def collect(fetch, mode, keys, config):
         tally = defaultdict(int)
         alternatives = []
         for slot in range(config["count"]):
+            if notify:
+                notify("search", slot + 1, config["count"], "")
             ent = inventory(remaining.values(), pools)
             needed = defaultdict(set)
             for _, _, branches in candidates(
-                mode, ent, pools, config["budget"], config["mix"], config["max_glove"]
+                mode, ent, pools, config["budget"], config["mix"], config["max_glove"], check=check
             ):
                 for o in branches:
                     if o["band"] not in attempted[o["name"]]:
                         needed[o["name"]].add(o["band"])
             tasks = interval_tasks(outputs, needed)
-            for s, _, row, stamp in batch(fetch, tasks, "outcomes"):
+            for s, _, row, stamp in batch(fetch, tasks, "outcomes", notify):
                 band = None if s.get("no_float") else tick(row["wear"])
                 key = s["name"], band
                 if key not in quotes or row["price"] < quotes[key]["price"]:
                     quotes[key] = dict(name=s["name"], band=band, price=row["price"], utc=stamp)
             for k, bands in needed.items():
                 attempted[k].update(bands)
-            result = solve(mode, remaining.values(), quotes.values(), **dict(config, count=1))
+            if notify:
+                notify("rank", slot + 1, config["count"], "")
+            result = solve(
+                mode, remaining.values(), quotes.values(), check=check, **dict(config, count=1)
+            )
             for key, v in result["stats"].items():
                 tally[key] += v
             if slot == 0:
@@ -171,9 +183,11 @@ def collect(fetch, mode, keys, config):
             alternatives=alternatives,
         )
         groups = report["plan"] + report["alternatives"]
-        confirmed, bad = verify(fetch, groups, source, skins)
+        confirmed, bad = verify(fetch, groups, source, skins, notify)
         if not bad:
             break
+        if notify:
+            notify("changed", len(bad), turn + 1, "")
         removed += len(bad)
         for key in bad:
             del source[key]

@@ -2,7 +2,7 @@
 
 **CS2 五红刀套与十粉上红自动配炉** · [English](#english) · [MIT](LICENSE) · [Codex Skill](skills/cs2-tradeup-ev/SKILL.md)
 
-给定预算、候选材料和产物价格，自动搜索组合，计算磨损、扣费后期望、收益率和亏损概率。可用本地快照复算，也可以用自己的 ECO 开放平台账号只读查价。支持命令行、Codex 和本地 HTML 报告。
+给定预算、候选材料和产物价格，自动搜索组合，计算磨损、扣费后期望、收益率和亏损概率。可用本地快照复算，也可以用自己的 ECO 开放平台账号只读查价。支持 Windows 桌面版、命令行、Codex 和本地 HTML 报告。
 
 | 模式 | 搜索范围 | 默认设置 |
 |---|---|---|
@@ -11,7 +11,15 @@
 
 只处理普通版材料。目录来自固定快照，特殊相位和部分特殊发行物品未纳入。支持多炉时按顺序选料并排除已用资产。程序没有自动购买、出售、读取私人库存或执行汰换的功能。
 
-## 先看一炉
+## Windows 桌面版
+
+**[下载 EXE · Windows x64](https://github.com/XMLL-collab/ECO-lianjinlao/releases/latest/download/ECO-lianjinlao-Windows-x64.exe)** · [使用说明](docs/windows.md) · [发布记录与 SHA-256](https://github.com/XMLL-collab/ECO-lianjinlao/releases/latest)
+
+双击即可运行，无需安装 Python。填写自己的 ECO Partner ID，导入或粘贴 RSA 私钥，点击「一键自动配炉」。私钥仅在本机签名，不写入配置或报告。启动时展示虚构示例，可先离线试用。当前 EXE 未做 Windows 代码签名。
+
+![ECO 炼金佬桌面版，离线演示数据](docs/desktop.png)
+
+## 命令行试用
 
 使用 Python 3.10+。在仓库根目录运行，离线演示无需网络、密钥或第三方包。
 
@@ -78,6 +86,8 @@ python -X utf8 -m unittest discover -s tests -v
 > 用 $cs2-tradeup-ev 运行十粉演示。每炉不超过 500 元，给我两炉不重料的方案，列出期望差额和亏损概率。
 
 ## English
+
+[Download the Windows x64 desktop app](https://github.com/XMLL-collab/ECO-lianjinlao/releases/latest/download/ECO-lianjinlao-Windows-x64.exe) or use the Python CLI. The desktop app has a Chinese interface and starts with fictional demo data. Provide your own ECO Partner ID and RSA key for live quotes. The executable is unsigned.
 
 ECO-lianjinlao searches five-input knife/glove and ten-input classified-to-covert trade-ups. Run the two `--demo` commands above with Python 3.10+ and open the local HTML files. The bundled prices are fictional. Use `--snapshot` with your own price bands or `--live` with a selected pool list and your own ECO credentials. Live mode queries asking prices and rechecks input listings. It cannot buy or trade items.
 
