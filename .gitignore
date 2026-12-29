@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.pem
+*.key
+*.p12
+*.sqlite*
+*.log
+*.json
+!skills/cs2-tradeup-ev/examples/demo.json
+.DS_Store
+.vscode/
+.idea/

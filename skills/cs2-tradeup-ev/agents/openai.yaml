@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS2 汰换估值"
+  short_description: "按给定的五件或十件方案估算磨损、收益与风险，支持 ECO 只读查价"
+  default_prompt: "用 $cs2-tradeup-ev 评估给定配方，说明磨损、扣费后期望和亏损概率。"
