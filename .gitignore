@@ -7,8 +7,12 @@ __pycache__/
 *.p12
 *.sqlite*
 *.log
+*.html
 *.json
+!skills/cs2-tradeup-ev/catalog.json
 !skills/cs2-tradeup-ev/examples/demo.json
+!skills/cs2-tradeup-ev/examples/pink.json
+!skills/cs2-tradeup-ev/examples/gold.json
 .DS_Store
 .vscode/
 .idea/

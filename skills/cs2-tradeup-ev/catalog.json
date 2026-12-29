@@ -1,0 +1,5201 @@
+{
+  "gold": {
+    "老五刀": {
+      "inputs": [
+        {
+          "name": "AK-47 | Fire Serpent",
+          "zh": "AK-47 | 火蛇",
+          "paint": 180,
+          "min": 0.06,
+          "max": 0.76
+        },
+        {
+          "name": "AK-47 | Jaguar",
+          "zh": "AK-47 | 美洲猛虎",
+          "paint": 316,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "AK-47 | Wasteland Rebel",
+          "zh": "AK-47 | 荒野反叛",
+          "paint": 380,
+          "min": 0.05,
+          "max": 0.7
+        },
+        {
+          "name": "AUG | Chameleon",
+          "zh": "AUG | 变色龙",
+          "paint": 280,
+          "min": 0.0,
+          "max": 0.5
+        },
+        {
+          "name": "AWP | Asiimov",
+          "zh": "AWP | 二西莫夫",
+          "paint": 279,
+          "min": 0.18,
+          "max": 1.0
+        },
+        {
+          "name": "AWP | Lightning Strike",
+          "zh": "AWP | 雷击",
+          "paint": 51,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "CZ75-Auto | Victoria",
+          "zh": "CZ75自动型 | 维多利亚",
+          "paint": 270,
+          "min": 0.0,
+          "max": 0.75
+        },
+        {
+          "name": "Desert Eagle | Golden Koi",
+          "zh": "沙漠之鹰 | 黄金锦鲤",
+          "paint": 185,
+          "min": 0.0,
+          "max": 0.12
+        },
+        {
+          "name": "M4A4 | Asiimov",
+          "zh": "M4A4 | 二西莫夫",
+          "paint": 255,
+          "min": 0.18,
+          "max": 1.0
+        },
+        {
+          "name": "M4A4 | Bullet Rain",
+          "zh": "M4A4 | 弹雨",
+          "paint": 155,
+          "min": 0.02,
+          "max": 0.46
+        },
+        {
+          "name": "M4A4 | Royal Paladin",
+          "zh": "M4A4 | 皇家圣骑士",
+          "paint": 512,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "M4A4 | X-Ray",
+          "zh": "M4A4 | X 射线",
+          "paint": 215,
+          "min": 0.0,
+          "max": 0.3
+        },
+        {
+          "name": "P2000 | Fire Elemental",
+          "zh": "P2000 | 火灵",
+          "paint": 389,
+          "min": 0.0,
+          "max": 0.6
+        },
+        {
+          "name": "P90 | Death by Kitty",
+          "zh": "P90 | 喵之萌杀",
+          "paint": 156,
+          "min": 0.08,
+          "max": 0.32
+        },
+        {
+          "name": "R8 Revolver | Fade",
+          "zh": "R8左轮手枪 | 渐变之色",
+          "paint": 522,
+          "min": 0.0,
+          "max": 0.4
+        },
+        {
+          "name": "SSG 08 | Blood in the Water",
+          "zh": "SSG 08 | 水中之血",
+          "paint": 222,
+          "min": 0.06,
+          "max": 0.2
+        },
+        {
+          "name": "Sawed-Off | The Kraken",
+          "zh": "截短霰弹枪 | 北海巨妖",
+          "paint": 256,
+          "min": 0.0,
+          "max": 0.4
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Bayonet",
+          "zh": "刺刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Bayonet | Blue Steel",
+          "zh": "刺刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Bayonet | Boreal Forest",
+          "zh": "刺刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bayonet | Case Hardened",
+          "zh": "刺刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Bayonet | Crimson Web",
+          "zh": "刺刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bayonet | Fade",
+          "zh": "刺刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Bayonet | Forest DDPAT",
+          "zh": "刺刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bayonet | Night",
+          "zh": "刺刀（★） | 噩梦之夜",
+          "paint": 40,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bayonet | Safari Mesh",
+          "zh": "刺刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bayonet | Scorched",
+          "zh": "刺刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bayonet | Slaughter",
+          "zh": "刺刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Bayonet | Stained",
+          "zh": "刺刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Bayonet | Urban Masked",
+          "zh": "刺刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Flip Knife",
+          "zh": "折叠刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Flip Knife | Blue Steel",
+          "zh": "折叠刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Flip Knife | Boreal Forest",
+          "zh": "折叠刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Flip Knife | Case Hardened",
+          "zh": "折叠刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Flip Knife | Crimson Web",
+          "zh": "折叠刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Flip Knife | Fade",
+          "zh": "折叠刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Flip Knife | Forest DDPAT",
+          "zh": "折叠刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Flip Knife | Night",
+          "zh": "折叠刀（★） | 噩梦之夜",
+          "paint": 40,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Flip Knife | Safari Mesh",
+          "zh": "折叠刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Flip Knife | Scorched",
+          "zh": "折叠刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Flip Knife | Slaughter",
+          "zh": "折叠刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Flip Knife | Stained",
+          "zh": "折叠刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Flip Knife | Urban Masked",
+          "zh": "折叠刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Gut Knife",
+          "zh": "穿肠刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Gut Knife | Blue Steel",
+          "zh": "穿肠刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Gut Knife | Boreal Forest",
+          "zh": "穿肠刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Gut Knife | Case Hardened",
+          "zh": "穿肠刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Gut Knife | Crimson Web",
+          "zh": "穿肠刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Gut Knife | Fade",
+          "zh": "穿肠刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Gut Knife | Forest DDPAT",
+          "zh": "穿肠刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Gut Knife | Night",
+          "zh": "穿肠刀（★） | 噩梦之夜",
+          "paint": 40,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Gut Knife | Safari Mesh",
+          "zh": "穿肠刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Gut Knife | Scorched",
+          "zh": "穿肠刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Gut Knife | Slaughter",
+          "zh": "穿肠刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Gut Knife | Stained",
+          "zh": "穿肠刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Gut Knife | Urban Masked",
+          "zh": "穿肠刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Karambit",
+          "zh": "爪子刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Karambit | Blue Steel",
+          "zh": "爪子刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Karambit | Boreal Forest",
+          "zh": "爪子刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Karambit | Case Hardened",
+          "zh": "爪子刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Karambit | Crimson Web",
+          "zh": "爪子刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Karambit | Fade",
+          "zh": "爪子刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Karambit | Forest DDPAT",
+          "zh": "爪子刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Karambit | Night",
+          "zh": "爪子刀（★） | 噩梦之夜",
+          "paint": 40,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Karambit | Safari Mesh",
+          "zh": "爪子刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Karambit | Scorched",
+          "zh": "爪子刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Karambit | Slaughter",
+          "zh": "爪子刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Karambit | Stained",
+          "zh": "爪子刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Karambit | Urban Masked",
+          "zh": "爪子刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ M9 Bayonet",
+          "zh": "M9 刺刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ M9 Bayonet | Blue Steel",
+          "zh": "M9 刺刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ M9 Bayonet | Boreal Forest",
+          "zh": "M9 刺刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ M9 Bayonet | Case Hardened",
+          "zh": "M9 刺刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ M9 Bayonet | Crimson Web",
+          "zh": "M9 刺刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ M9 Bayonet | Fade",
+          "zh": "M9 刺刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ M9 Bayonet | Forest DDPAT",
+          "zh": "M9 刺刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ M9 Bayonet | Night",
+          "zh": "M9 刺刀（★） | 噩梦之夜",
+          "paint": 40,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ M9 Bayonet | Safari Mesh",
+          "zh": "M9 刺刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ M9 Bayonet | Scorched",
+          "zh": "M9 刺刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ M9 Bayonet | Slaughter",
+          "zh": "M9 刺刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ M9 Bayonet | Stained",
+          "zh": "M9 刺刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ M9 Bayonet | Urban Masked",
+          "zh": "M9 刺刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "knife"
+    },
+    "猎杀": {
+      "inputs": [
+        {
+          "name": "AK-47 | Vulcan",
+          "zh": "AK-47 | 火神",
+          "paint": 302,
+          "min": 0.0,
+          "max": 0.9
+        },
+        {
+          "name": "M4A4 | Desert-Strike",
+          "zh": "M4A4 | 沙漠精英",
+          "paint": 336,
+          "min": 0.0,
+          "max": 0.7
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Huntsman Knife",
+          "zh": "猎杀者匕首（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Huntsman Knife | Blue Steel",
+          "zh": "猎杀者匕首（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Huntsman Knife | Boreal Forest",
+          "zh": "猎杀者匕首（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Huntsman Knife | Case Hardened",
+          "zh": "猎杀者匕首（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Huntsman Knife | Crimson Web",
+          "zh": "猎杀者匕首（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Huntsman Knife | Fade",
+          "zh": "猎杀者匕首（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Huntsman Knife | Forest DDPAT",
+          "zh": "猎杀者匕首（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Huntsman Knife | Night",
+          "zh": "猎杀者匕首（★） | 噩梦之夜",
+          "paint": 40,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Huntsman Knife | Safari Mesh",
+          "zh": "猎杀者匕首（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Huntsman Knife | Scorched",
+          "zh": "猎杀者匕首（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Huntsman Knife | Slaughter",
+          "zh": "猎杀者匕首（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Huntsman Knife | Stained",
+          "zh": "猎杀者匕首（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Huntsman Knife | Urban Masked",
+          "zh": "猎杀者匕首（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "knife"
+    },
+    "突围": {
+      "inputs": [
+        {
+          "name": "M4A1-S | Cyrex",
+          "zh": "M4A1消音版 | 次时代",
+          "paint": 360,
+          "min": 0.0,
+          "max": 0.5
+        },
+        {
+          "name": "P90 | Asiimov",
+          "zh": "P90 | 二西莫夫",
+          "paint": 359,
+          "min": 0.0,
+          "max": 0.92
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Butterfly Knife",
+          "zh": "蝴蝶刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Butterfly Knife | Blue Steel",
+          "zh": "蝴蝶刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Butterfly Knife | Boreal Forest",
+          "zh": "蝴蝶刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Butterfly Knife | Case Hardened",
+          "zh": "蝴蝶刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Butterfly Knife | Crimson Web",
+          "zh": "蝴蝶刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Butterfly Knife | Fade",
+          "zh": "蝴蝶刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Butterfly Knife | Forest DDPAT",
+          "zh": "蝴蝶刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Butterfly Knife | Night",
+          "zh": "蝴蝶刀（★） | 噩梦之夜",
+          "paint": 40,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Butterfly Knife | Safari Mesh",
+          "zh": "蝴蝶刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Butterfly Knife | Scorched",
+          "zh": "蝴蝶刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Butterfly Knife | Slaughter",
+          "zh": "蝴蝶刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Butterfly Knife | Stained",
+          "zh": "蝴蝶刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Butterfly Knife | Urban Masked",
+          "zh": "蝴蝶刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "knife"
+    },
+    "弯刀": {
+      "inputs": [
+        {
+          "name": "AK-47 | Aquamarine Revenge",
+          "zh": "AK-47 | 深海复仇",
+          "paint": 474,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "AWP | Hyper Beast",
+          "zh": "AWP | 暴怒野兽",
+          "paint": 475,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Falchion Knife",
+          "zh": "弯刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Falchion Knife | Blue Steel",
+          "zh": "弯刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Falchion Knife | Boreal Forest",
+          "zh": "弯刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Falchion Knife | Case Hardened",
+          "zh": "弯刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Falchion Knife | Crimson Web",
+          "zh": "弯刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Falchion Knife | Fade",
+          "zh": "弯刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Falchion Knife | Forest DDPAT",
+          "zh": "弯刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Falchion Knife | Night",
+          "zh": "弯刀（★） | 噩梦之夜",
+          "paint": 40,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Falchion Knife | Safari Mesh",
+          "zh": "弯刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Falchion Knife | Scorched",
+          "zh": "弯刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Falchion Knife | Slaughter",
+          "zh": "弯刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Falchion Knife | Stained",
+          "zh": "弯刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Falchion Knife | Urban Masked",
+          "zh": "弯刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "knife"
+    },
+    "双匕": {
+      "inputs": [
+        {
+          "name": "M4A1-S | Golden Coil",
+          "zh": "M4A1消音版 | 金蛇缠绕",
+          "paint": 497,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "USP-S | Kill Confirmed",
+          "zh": "USP消音版 | 枪响人亡",
+          "paint": 504,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Shadow Daggers",
+          "zh": "暗影双匕（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Shadow Daggers | Blue Steel",
+          "zh": "暗影双匕（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Shadow Daggers | Boreal Forest",
+          "zh": "暗影双匕（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Shadow Daggers | Case Hardened",
+          "zh": "暗影双匕（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Shadow Daggers | Crimson Web",
+          "zh": "暗影双匕（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Shadow Daggers | Fade",
+          "zh": "暗影双匕（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Shadow Daggers | Forest DDPAT",
+          "zh": "暗影双匕（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Shadow Daggers | Night",
+          "zh": "暗影双匕（★） | 噩梦之夜",
+          "paint": 40,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Shadow Daggers | Safari Mesh",
+          "zh": "暗影双匕（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Shadow Daggers | Scorched",
+          "zh": "暗影双匕（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Shadow Daggers | Slaughter",
+          "zh": "暗影双匕（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Shadow Daggers | Stained",
+          "zh": "暗影双匕（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Shadow Daggers | Urban Masked",
+          "zh": "暗影双匕（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "knife"
+    },
+    "鲍伊": {
+      "inputs": [
+        {
+          "name": "AK-47 | Fuel Injector",
+          "zh": "AK-47 | 燃料喷射器",
+          "paint": 524,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "M4A4 | The Battlestar",
+          "zh": "M4A4 | 战场之星",
+          "paint": 533,
+          "min": 0.0,
+          "max": 0.64
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Bowie Knife",
+          "zh": "鲍伊猎刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Bowie Knife | Blue Steel",
+          "zh": "鲍伊猎刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Bowie Knife | Boreal Forest",
+          "zh": "鲍伊猎刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bowie Knife | Case Hardened",
+          "zh": "鲍伊猎刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Bowie Knife | Crimson Web",
+          "zh": "鲍伊猎刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bowie Knife | Fade",
+          "zh": "鲍伊猎刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Bowie Knife | Forest DDPAT",
+          "zh": "鲍伊猎刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bowie Knife | Night",
+          "zh": "鲍伊猎刀（★） | 噩梦之夜",
+          "paint": 40,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bowie Knife | Safari Mesh",
+          "zh": "鲍伊猎刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bowie Knife | Scorched",
+          "zh": "鲍伊猎刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bowie Knife | Slaughter",
+          "zh": "鲍伊猎刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Bowie Knife | Stained",
+          "zh": "鲍伊猎刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Bowie Knife | Urban Masked",
+          "zh": "鲍伊猎刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "knife"
+    },
+    "一代": {
+      "inputs": [
+        {
+          "name": "AWP | Oni Taiji",
+          "zh": "AWP | 鬼退治",
+          "paint": 662,
+          "min": 0.0,
+          "max": 0.5
+        },
+        {
+          "name": "Five-SeveN | Hyper Beast",
+          "zh": "FN57 | 暴怒野兽",
+          "paint": 660,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "M4A4 | Buzz Kill",
+          "zh": "M4A4 | 喧嚣杀戮",
+          "paint": 632,
+          "min": 0.0,
+          "max": 0.7
+        },
+        {
+          "name": "SSG 08 | Dragonfire",
+          "zh": "SSG 08 | 炎龙之焰",
+          "paint": 624,
+          "min": 0.0,
+          "max": 0.5
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Bloodhound Gloves | Bronzed",
+          "zh": "血猎手套（★） | 染铜",
+          "paint": 10008,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bloodhound Gloves | Charred",
+          "zh": "血猎手套（★） | 焦炭",
+          "paint": 10006,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bloodhound Gloves | Guerrilla",
+          "zh": "血猎手套（★） | 游击队",
+          "paint": 10039,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Bloodhound Gloves | Snakebite",
+          "zh": "血猎手套（★） | 蛇咬",
+          "paint": 10007,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Convoy",
+          "zh": "驾驶手套（★） | 护卫",
+          "paint": 10015,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Crimson Weave",
+          "zh": "驾驶手套（★） | 深红织物",
+          "paint": 10016,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Diamondback",
+          "zh": "驾驶手套（★） | 菱背蛇纹",
+          "paint": 10040,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Lunar Weave",
+          "zh": "驾驶手套（★） | 月色织物",
+          "paint": 10013,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hand Wraps | Badlands",
+          "zh": "裹手（★） | 恶土",
+          "paint": 10036,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hand Wraps | Leather",
+          "zh": "裹手（★） | 皮革",
+          "paint": 10009,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hand Wraps | Slaughter",
+          "zh": "裹手（★） | 屠夫",
+          "paint": 10021,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hand Wraps | Spruce DDPAT",
+          "zh": "裹手（★） | 云杉 DDPAT",
+          "paint": 10010,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Moto Gloves | Boom!",
+          "zh": "摩托手套（★） | *嘣！*",
+          "paint": 10027,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Moto Gloves | Cool Mint",
+          "zh": "摩托手套（★） | 清凉薄荷",
+          "paint": 10028,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Moto Gloves | Eclipse",
+          "zh": "摩托手套（★） | 日蚀",
+          "paint": 10024,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Moto Gloves | Spearmint",
+          "zh": "摩托手套（★） | 薄荷",
+          "paint": 10026,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Crimson Kimono",
+          "zh": "专业手套（★） | 深红和服",
+          "paint": 10033,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Emerald Web",
+          "zh": "专业手套（★） | 翠绿之网",
+          "paint": 10034,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Forest DDPAT",
+          "zh": "专业手套（★） | 森林 DDPAT",
+          "paint": 10030,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Foundation",
+          "zh": "专业手套（★） | 元勋",
+          "paint": 10035,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Arid",
+          "zh": "运动手套（★） | 干旱",
+          "paint": 10019,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Hedge Maze",
+          "zh": "运动手套（★） | 树篱迷宫",
+          "paint": 10038,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Pandora's Box",
+          "zh": "运动手套（★） | 潘多拉之盒",
+          "paint": 10037,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Superconductor",
+          "zh": "运动手套（★） | 超导体",
+          "paint": 10018,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "glove"
+    },
+    "二代": {
+      "inputs": [
+        {
+          "name": "AK-47 | Head Shot",
+          "zh": "AK-47 | 一发入魂",
+          "paint": 1221,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "M4A4 | Neo-Noir",
+          "zh": "M4A4 | 黑色魅影",
+          "paint": 695,
+          "min": 0.0,
+          "max": 0.9
+        },
+        {
+          "name": "M4A4 | Temukau",
+          "zh": "M4A4 | 反冲精英",
+          "paint": 1228,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "MP7 | Bloodsport",
+          "zh": "MP7 | 血腥运动",
+          "paint": 696,
+          "min": 0.0,
+          "max": 0.65
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Driver Gloves | Imperial Plaid",
+          "zh": "驾驶手套（★） | 蓝紫格子",
+          "paint": 10042,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | King Snake",
+          "zh": "驾驶手套（★） | 王蛇",
+          "paint": 10041,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Overtake",
+          "zh": "驾驶手套（★） | 超越",
+          "paint": 10043,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Racing Green",
+          "zh": "驾驶手套（★） | 墨绿色调",
+          "paint": 10044,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hand Wraps | Arboreal",
+          "zh": "裹手（★） | 森林色调",
+          "paint": 10056,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hand Wraps | Cobalt Skulls",
+          "zh": "裹手（★） | 钴蓝骷髅",
+          "paint": 10053,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hand Wraps | Duct Tape",
+          "zh": "裹手（★） | 防水布胶带",
+          "paint": 10055,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hand Wraps | Overprint",
+          "zh": "裹手（★） | 套印",
+          "paint": 10054,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hydra Gloves | Case Hardened",
+          "zh": "九头蛇手套（★） | 表面淬火",
+          "paint": 10060,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hydra Gloves | Emerald",
+          "zh": "九头蛇手套（★） | 翡翠色调",
+          "paint": 10057,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hydra Gloves | Mangrove",
+          "zh": "九头蛇手套（★） | 红树林",
+          "paint": 10058,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hydra Gloves | Rattler",
+          "zh": "九头蛇手套（★） | 响尾蛇",
+          "paint": 10059,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Moto Gloves | POW!",
+          "zh": "摩托手套（★） | 嘭！",
+          "paint": 10049,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Moto Gloves | Polygon",
+          "zh": "摩托手套（★） | 多边形",
+          "paint": 10052,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Moto Gloves | Transport",
+          "zh": "摩托手套（★） | 交运",
+          "paint": 10051,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Moto Gloves | Turtle",
+          "zh": "摩托手套（★） | 玳瑁",
+          "paint": 10050,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Buckshot",
+          "zh": "专业手套（★） | 狩鹿",
+          "paint": 10062,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Crimson Web",
+          "zh": "专业手套（★） | 深红之网",
+          "paint": 10061,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Fade",
+          "zh": "专业手套（★） | 渐变之色",
+          "paint": 10063,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Mogul",
+          "zh": "专业手套（★） | 大腕",
+          "paint": 10064,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Amphibious",
+          "zh": "运动手套（★） | 双栖",
+          "paint": 10045,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Bronze Morph",
+          "zh": "运动手套（★） | 青铜形态",
+          "paint": 10046,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Omega",
+          "zh": "运动手套（★） | 欧米伽",
+          "paint": 10047,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Vice",
+          "zh": "运动手套（★） | 迈阿密风云",
+          "paint": 10048,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "glove"
+    },
+    "头号": {
+      "inputs": [
+        {
+          "name": "AK-47 | Asiimov",
+          "zh": "AK-47 | 二西莫夫",
+          "paint": 801,
+          "min": 0.05,
+          "max": 0.7
+        },
+        {
+          "name": "AK-47 | Neon Rider",
+          "zh": "AK-47 | 霓虹骑士",
+          "paint": 707,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "AWP | Neo-Noir",
+          "zh": "AWP | 黑色魅影",
+          "paint": 803,
+          "min": 0.0,
+          "max": 0.5
+        },
+        {
+          "name": "Desert Eagle | Code Red",
+          "zh": "沙漠之鹰 | 红色代号",
+          "paint": 711,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Navaja Knife",
+          "zh": "折刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Navaja Knife | Blue Steel",
+          "zh": "折刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Navaja Knife | Boreal Forest",
+          "zh": "折刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Navaja Knife | Case Hardened",
+          "zh": "折刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Navaja Knife | Crimson Web",
+          "zh": "折刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Navaja Knife | Fade",
+          "zh": "折刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Navaja Knife | Forest DDPAT",
+          "zh": "折刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Navaja Knife | Night Stripe",
+          "zh": "折刀（★） | 夜色",
+          "paint": 735,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Navaja Knife | Safari Mesh",
+          "zh": "折刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Navaja Knife | Scorched",
+          "zh": "折刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Navaja Knife | Slaughter",
+          "zh": "折刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Navaja Knife | Stained",
+          "zh": "折刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Navaja Knife | Urban Masked",
+          "zh": "折刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Stiletto Knife",
+          "zh": "短剑（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Stiletto Knife | Blue Steel",
+          "zh": "短剑（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Stiletto Knife | Boreal Forest",
+          "zh": "短剑（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Stiletto Knife | Case Hardened",
+          "zh": "短剑（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Stiletto Knife | Crimson Web",
+          "zh": "短剑（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Stiletto Knife | Fade",
+          "zh": "短剑（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Stiletto Knife | Forest DDPAT",
+          "zh": "短剑（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Stiletto Knife | Night Stripe",
+          "zh": "短剑（★） | 夜色",
+          "paint": 735,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Stiletto Knife | Safari Mesh",
+          "zh": "短剑（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Stiletto Knife | Scorched",
+          "zh": "短剑（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Stiletto Knife | Slaughter",
+          "zh": "短剑（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Stiletto Knife | Stained",
+          "zh": "短剑（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Stiletto Knife | Urban Masked",
+          "zh": "短剑（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Talon Knife",
+          "zh": "锯齿爪刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Talon Knife | Blue Steel",
+          "zh": "锯齿爪刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Talon Knife | Boreal Forest",
+          "zh": "锯齿爪刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Talon Knife | Case Hardened",
+          "zh": "锯齿爪刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Talon Knife | Crimson Web",
+          "zh": "锯齿爪刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Talon Knife | Fade",
+          "zh": "锯齿爪刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Talon Knife | Forest DDPAT",
+          "zh": "锯齿爪刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Talon Knife | Night Stripe",
+          "zh": "锯齿爪刀（★） | 夜色",
+          "paint": 735,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Talon Knife | Safari Mesh",
+          "zh": "锯齿爪刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Talon Knife | Scorched",
+          "zh": "锯齿爪刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Talon Knife | Slaughter",
+          "zh": "锯齿爪刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Talon Knife | Stained",
+          "zh": "锯齿爪刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Talon Knife | Urban Masked",
+          "zh": "锯齿爪刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Ursus Knife",
+          "zh": "熊刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Ursus Knife | Blue Steel",
+          "zh": "熊刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Ursus Knife | Boreal Forest",
+          "zh": "熊刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Ursus Knife | Case Hardened",
+          "zh": "熊刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Ursus Knife | Crimson Web",
+          "zh": "熊刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Ursus Knife | Fade",
+          "zh": "熊刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Ursus Knife | Forest DDPAT",
+          "zh": "熊刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Ursus Knife | Night Stripe",
+          "zh": "熊刀（★） | 夜色",
+          "paint": 735,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Ursus Knife | Safari Mesh",
+          "zh": "熊刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Ursus Knife | Scorched",
+          "zh": "熊刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Ursus Knife | Slaughter",
+          "zh": "熊刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Ursus Knife | Stained",
+          "zh": "熊刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Ursus Knife | Urban Masked",
+          "zh": "熊刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "knife"
+    },
+    "裂空": {
+      "inputs": [
+        {
+          "name": "AK-47 | Legion of Anubis",
+          "zh": "AK-47 | 阿努比斯军团",
+          "paint": 959,
+          "min": 0.0,
+          "max": 0.7
+        },
+        {
+          "name": "AWP | Containment Breach",
+          "zh": "AWP | 冲出重围",
+          "paint": 887,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Desert Eagle | Printstream",
+          "zh": "沙漠之鹰 | 印花集",
+          "paint": 962,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "MAC-10 | Stalker",
+          "zh": "MAC-10 | 潜行者",
+          "paint": 898,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Nomad Knife",
+          "zh": "流浪者匕首（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Nomad Knife | Blue Steel",
+          "zh": "流浪者匕首（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Nomad Knife | Boreal Forest",
+          "zh": "流浪者匕首（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Nomad Knife | Case Hardened",
+          "zh": "流浪者匕首（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Nomad Knife | Crimson Web",
+          "zh": "流浪者匕首（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Nomad Knife | Fade",
+          "zh": "流浪者匕首（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Nomad Knife | Forest DDPAT",
+          "zh": "流浪者匕首（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Nomad Knife | Night Stripe",
+          "zh": "流浪者匕首（★） | 夜色",
+          "paint": 735,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Nomad Knife | Safari Mesh",
+          "zh": "流浪者匕首（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Nomad Knife | Scorched",
+          "zh": "流浪者匕首（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Nomad Knife | Slaughter",
+          "zh": "流浪者匕首（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Nomad Knife | Stained",
+          "zh": "流浪者匕首（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Nomad Knife | Urban Masked",
+          "zh": "流浪者匕首（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Paracord Knife",
+          "zh": "系绳匕首（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Paracord Knife | Blue Steel",
+          "zh": "系绳匕首（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Paracord Knife | Boreal Forest",
+          "zh": "系绳匕首（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Paracord Knife | Case Hardened",
+          "zh": "系绳匕首（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Paracord Knife | Crimson Web",
+          "zh": "系绳匕首（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Paracord Knife | Fade",
+          "zh": "系绳匕首（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Paracord Knife | Forest DDPAT",
+          "zh": "系绳匕首（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Paracord Knife | Night Stripe",
+          "zh": "系绳匕首（★） | 夜色",
+          "paint": 735,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Paracord Knife | Safari Mesh",
+          "zh": "系绳匕首（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Paracord Knife | Scorched",
+          "zh": "系绳匕首（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Paracord Knife | Slaughter",
+          "zh": "系绳匕首（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Paracord Knife | Stained",
+          "zh": "系绳匕首（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Paracord Knife | Urban Masked",
+          "zh": "系绳匕首（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Skeleton Knife",
+          "zh": "骷髅匕首（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Skeleton Knife | Blue Steel",
+          "zh": "骷髅匕首（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Skeleton Knife | Boreal Forest",
+          "zh": "骷髅匕首（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Skeleton Knife | Case Hardened",
+          "zh": "骷髅匕首（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Skeleton Knife | Crimson Web",
+          "zh": "骷髅匕首（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Skeleton Knife | Fade",
+          "zh": "骷髅匕首（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Skeleton Knife | Forest DDPAT",
+          "zh": "骷髅匕首（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Skeleton Knife | Night Stripe",
+          "zh": "骷髅匕首（★） | 夜色",
+          "paint": 735,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Skeleton Knife | Safari Mesh",
+          "zh": "骷髅匕首（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Skeleton Knife | Scorched",
+          "zh": "骷髅匕首（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Skeleton Knife | Slaughter",
+          "zh": "骷髅匕首（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Skeleton Knife | Stained",
+          "zh": "骷髅匕首（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Skeleton Knife | Urban Masked",
+          "zh": "骷髅匕首（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Survival Knife",
+          "zh": "求生匕首（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Survival Knife | Blue Steel",
+          "zh": "求生匕首（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Survival Knife | Boreal Forest",
+          "zh": "求生匕首（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Survival Knife | Case Hardened",
+          "zh": "求生匕首（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Survival Knife | Crimson Web",
+          "zh": "求生匕首（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Survival Knife | Fade",
+          "zh": "求生匕首（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Survival Knife | Forest DDPAT",
+          "zh": "求生匕首（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Survival Knife | Night Stripe",
+          "zh": "求生匕首（★） | 夜色",
+          "paint": 735,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Survival Knife | Safari Mesh",
+          "zh": "求生匕首（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Survival Knife | Scorched",
+          "zh": "求生匕首（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Survival Knife | Slaughter",
+          "zh": "求生匕首（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Survival Knife | Stained",
+          "zh": "求生匕首（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Survival Knife | Urban Masked",
+          "zh": "求生匕首（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "knife"
+    },
+    "经典": {
+      "inputs": [
+        {
+          "name": "AWP | Wildfire",
+          "zh": "AWP | 野火",
+          "paint": 917,
+          "min": 0.01,
+          "max": 0.7
+        },
+        {
+          "name": "FAMAS | Commemoration",
+          "zh": "法玛斯 | 纪念碑",
+          "paint": 919,
+          "min": 0.0,
+          "max": 0.5
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Classic Knife",
+          "zh": "海豹短刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Classic Knife | Blue Steel",
+          "zh": "海豹短刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Classic Knife | Boreal Forest",
+          "zh": "海豹短刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Classic Knife | Case Hardened",
+          "zh": "海豹短刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Classic Knife | Crimson Web",
+          "zh": "海豹短刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Classic Knife | Fade",
+          "zh": "海豹短刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Classic Knife | Forest DDPAT",
+          "zh": "海豹短刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Classic Knife | Night Stripe",
+          "zh": "海豹短刀（★） | 夜色",
+          "paint": 735,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Classic Knife | Safari Mesh",
+          "zh": "海豹短刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Classic Knife | Scorched",
+          "zh": "海豹短刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Classic Knife | Slaughter",
+          "zh": "海豹短刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Classic Knife | Stained",
+          "zh": "海豹短刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Classic Knife | Urban Masked",
+          "zh": "海豹短刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "knife"
+    },
+    "三代": {
+      "inputs": [
+        {
+          "name": "AWP | Chromatic Aberration",
+          "zh": "AWP | 迷人眼",
+          "paint": 1144,
+          "min": 0.0,
+          "max": 0.7
+        },
+        {
+          "name": "Glock-18 | Neo-Noir",
+          "zh": "格洛克18型 | 黑色魅影",
+          "paint": 988,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "M4A1-S | Printstream",
+          "zh": "M4A1消音版 | 印花集",
+          "paint": 984,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "M4A4 | In Living Color",
+          "zh": "M4A4 | 活色生香",
+          "paint": 1041,
+          "min": 0.0,
+          "max": 0.79
+        },
+        {
+          "name": "USP-S | Printstream",
+          "zh": "USP消音版 | 印花集",
+          "paint": 1142,
+          "min": 0.0,
+          "max": 0.85
+        },
+        {
+          "name": "USP-S | The Traitor",
+          "zh": "USP消音版 | 倒吊人",
+          "paint": 1040,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Broken Fang Gloves | Jade",
+          "zh": "狂牙手套（★） | 翡翠",
+          "paint": 10085,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Broken Fang Gloves | Needle Point",
+          "zh": "狂牙手套（★） | 针尖",
+          "paint": 10087,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Broken Fang Gloves | Unhinged",
+          "zh": "狂牙手套（★） | 精神错乱",
+          "paint": 10088,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Broken Fang Gloves | Yellow-banded",
+          "zh": "狂牙手套（★） | 黄色斑纹",
+          "paint": 10086,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Black Tie",
+          "zh": "驾驶手套（★） | 西装革履",
+          "paint": 10072,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Queen Jaguar",
+          "zh": "驾驶手套（★） | 美洲豹女王",
+          "paint": 10071,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Rezan the Red",
+          "zh": "驾驶手套（★） | 绯红列赞",
+          "paint": 10069,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Snow Leopard",
+          "zh": "驾驶手套（★） | 雪豹",
+          "paint": 10070,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hand Wraps | CAUTION!",
+          "zh": "裹手（★） | 警告！",
+          "paint": 10084,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hand Wraps | Constrictor",
+          "zh": "裹手（★） | 蟒蛇",
+          "paint": 10083,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hand Wraps | Desert Shamagh",
+          "zh": "裹手（★） | 沙漠头巾",
+          "paint": 10081,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Hand Wraps | Giraffe",
+          "zh": "裹手（★） | 长颈鹿",
+          "paint": 10082,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Moto Gloves | 3rd Commando Company",
+          "zh": "摩托手套（★） | 第三特种兵连",
+          "paint": 10080,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Moto Gloves | Blood Pressure",
+          "zh": "摩托手套（★） | 血压",
+          "paint": 10079,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Moto Gloves | Finish Line",
+          "zh": "摩托手套（★） | 终点线",
+          "paint": 10077,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Moto Gloves | Smoke Out",
+          "zh": "摩托手套（★） | 小心烟雾弹",
+          "paint": 10078,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Field Agent",
+          "zh": "专业手套（★） | 一线特工",
+          "paint": 10068,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Lt. Commander",
+          "zh": "专业手套（★） | 陆军少尉长官",
+          "paint": 10066,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Marble Fade",
+          "zh": "专业手套（★） | 渐变大理石",
+          "paint": 10065,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Tiger Strike",
+          "zh": "专业手套（★） | 老虎精英",
+          "paint": 10067,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Big Game",
+          "zh": "运动手套（★） | 大型猎物",
+          "paint": 10074,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Nocts",
+          "zh": "运动手套（★） | 夜行衣",
+          "paint": 10076,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Scarlet Shamagh",
+          "zh": "运动手套（★） | 猩红头巾",
+          "paint": 10075,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Slingshot",
+          "zh": "运动手套（★） | 弹弓",
+          "paint": 10073,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "glove"
+    },
+    "廓尔喀": {
+      "inputs": [
+        {
+          "name": "AK-47 | Inheritance",
+          "zh": "AK-47 | 传承",
+          "paint": 1171,
+          "min": 0.0,
+          "max": 0.797346
+        },
+        {
+          "name": "AWP | Chrome Cannon",
+          "zh": "AWP | 镀铬大炮",
+          "paint": 1170,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Glock-18 | Gold Toof",
+          "zh": "格洛克18型 | 大金牙",
+          "paint": 129,
+          "min": 0.0,
+          "max": 0.730496
+        },
+        {
+          "name": "M4A1-S | Vaporwave",
+          "zh": "M4A1消音版 | 蒸汽波",
+          "paint": 106,
+          "min": 0.0,
+          "max": 0.597321
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Kukri Knife",
+          "zh": "廓尔喀刀（★）",
+          "paint": null,
+          "no_float": true
+        },
+        {
+          "name": "★ Kukri Knife | Blue Steel",
+          "zh": "廓尔喀刀（★） | 蓝钢",
+          "paint": 42,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Kukri Knife | Boreal Forest",
+          "zh": "廓尔喀刀（★） | 北方森林",
+          "paint": 77,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Kukri Knife | Case Hardened",
+          "zh": "廓尔喀刀（★） | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Kukri Knife | Crimson Web",
+          "zh": "廓尔喀刀（★） | 深红之网",
+          "paint": 12,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Kukri Knife | Fade",
+          "zh": "廓尔喀刀（★） | 渐变之色",
+          "paint": 38,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "★ Kukri Knife | Forest DDPAT",
+          "zh": "廓尔喀刀（★） | 森林 DDPAT",
+          "paint": 5,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Kukri Knife | Night Stripe",
+          "zh": "廓尔喀刀（★） | 夜色",
+          "paint": 735,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Kukri Knife | Safari Mesh",
+          "zh": "廓尔喀刀（★） | 狩猎网格",
+          "paint": 72,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Kukri Knife | Scorched",
+          "zh": "廓尔喀刀（★） | 枯焦之色",
+          "paint": 175,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Kukri Knife | Slaughter",
+          "zh": "廓尔喀刀（★） | 屠夫",
+          "paint": 59,
+          "min": 0.01,
+          "max": 0.26
+        },
+        {
+          "name": "★ Kukri Knife | Stained",
+          "zh": "廓尔喀刀（★） | 人工染色",
+          "paint": 43,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "★ Kukri Knife | Urban Masked",
+          "zh": "廓尔喀刀（★） | 都市伪装",
+          "paint": 143,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "knife"
+    },
+    "死手": {
+      "inputs": [
+        {
+          "name": "AWP | Queen's Gambit",
+          "zh": "AWP | 后翼弃兵",
+          "paint": 1422,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Glock-18 | Fully Tuned",
+          "zh": "格洛克18型 | 巅峰状态",
+          "paint": 1421,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "★ Driver Gloves | Brocade Crane",
+          "zh": "驾驶手套（★） | 深红鹤服",
+          "paint": 1399,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Brocade Flowers",
+          "zh": "驾驶手套（★） | 繁花似锦",
+          "paint": 1400,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Dragon Fists",
+          "zh": "驾驶手套（★） | 龙拳",
+          "paint": 1401,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Garden",
+          "zh": "驾驶手套（★） | 花园",
+          "paint": 1402,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Hand Sweaters",
+          "zh": "驾驶手套（★） | 针织手套",
+          "paint": 1439,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Plum Quill",
+          "zh": "驾驶手套（★） | 蓝紫点子",
+          "paint": 1412,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Seigaiha",
+          "zh": "驾驶手套（★） | 青海波",
+          "paint": 1404,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Driver Gloves | Wave Chaser",
+          "zh": "驾驶手套（★） | 逐沧浪",
+          "paint": 1398,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Big Swell",
+          "zh": "专业手套（★） | 狂澜",
+          "paint": 1437,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Blackbook",
+          "zh": "专业手套（★） | 黑皮书",
+          "paint": 1414,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Chocolate Chesterfield",
+          "zh": "专业手套（★） | 可可伯爵",
+          "paint": 1415,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Cloud Chaser",
+          "zh": "专业手套（★） | 青云狩",
+          "paint": 1440,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Lime Polycam",
+          "zh": "专业手套（★） | 青柠迷彩",
+          "paint": 1413,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Pillow Punchers",
+          "zh": "专业手套（★） | 羽袭",
+          "paint": 1438,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Specialist Gloves | Sunburst",
+          "zh": "专业手套（★） | 日芒",
+          "paint": 1416,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Blaze",
+          "zh": "运动手套（★） | 炽烈之炎",
+          "paint": 1407,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Creme Pinstripe",
+          "zh": "运动手套（★） | 奶油细条纹",
+          "paint": 1408,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Frosty",
+          "zh": "运动手套（★） | 寒霜",
+          "paint": 1406,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Occult",
+          "zh": "运动手套（★） | 隐知",
+          "paint": 1417,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Red Racer",
+          "zh": "运动手套（★） | 赤色追风",
+          "paint": 1409,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Ultra Violent",
+          "zh": "运动手套（★） | 紫外狂潮",
+          "paint": 1410,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "★ Sport Gloves | Violet Beadwork",
+          "zh": "运动手套（★） | 紫罗兰珠绣",
+          "paint": 1405,
+          "min": 0.06,
+          "max": 0.8
+        }
+      ],
+      "kind": "glove"
+    }
+  },
+  "pink": {
+    "阿努比斯": {
+      "inputs": [
+        {
+          "name": "FAMAS | Waters of Nephthys",
+          "zh": "法玛斯 | 奈芙蒂斯之河",
+          "paint": 1241,
+          "min": 0.0,
+          "max": 0.7
+        },
+        {
+          "name": "P250 | Apep's Curse",
+          "zh": "P250 | 阿佩普之咒",
+          "paint": 1248,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A4 | Eye of Horus",
+          "zh": "M4A4 | 荷鲁斯之眼",
+          "paint": 1255,
+          "min": 0.0,
+          "max": 0.7
+        }
+      ]
+    },
+    "蔓藤纹": {
+      "inputs": [
+        {
+          "name": "Desert Eagle | Eastern Enigma",
+          "zh": "沙漠之鹰 | 东方之谜",
+          "paint": 1458,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "M4A4 | Falak",
+          "zh": "M4A4 | 吞天巨蛇",
+          "paint": 1463,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Consequence of the Jinn",
+          "zh": "AK-47 | 精灵之噬",
+          "paint": 1466,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "AWP | Sovereign Flame",
+          "zh": "AWP | 无上之焰",
+          "paint": 1465,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "英勇": {
+      "inputs": [
+        {
+          "name": "AWP | Graphite",
+          "zh": "AWP | 石墨黑",
+          "paint": 212,
+          "min": 0.0,
+          "max": 0.12
+        },
+        {
+          "name": "P2000 | Ocean Foam",
+          "zh": "P2000 | 海之泡沫",
+          "paint": 211,
+          "min": 0.0,
+          "max": 0.12
+        },
+        {
+          "name": "P90 | Emerald Dragon",
+          "zh": "P90 | 翡翠之龙",
+          "paint": 182,
+          "min": 0.06,
+          "max": 0.52
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Fire Serpent",
+          "zh": "AK-47 | 火蛇",
+          "paint": 180,
+          "min": 0.06,
+          "max": 0.76
+        },
+        {
+          "name": "Desert Eagle | Golden Koi",
+          "zh": "沙漠之鹰 | 黄金锦鲤",
+          "paint": 185,
+          "min": 0.0,
+          "max": 0.12
+        }
+      ]
+    },
+    "运河水城": {
+      "inputs": [
+        {
+          "name": "MAG-7 | Cinquedea",
+          "zh": "MAG-7 | 五指短剑",
+          "paint": 737,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | The Prince",
+          "zh": "AWP | 王子",
+          "paint": 736,
+          "min": 0.0,
+          "max": 0.6
+        }
+      ]
+    },
+    "古堡激战": {
+      "inputs": [
+        {
+          "name": "M4A1-S | Knight",
+          "zh": "M4A1消音版 | 骑士",
+          "paint": 326,
+          "min": 0.0,
+          "max": 0.1
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Dragon Lore",
+          "zh": "AWP | 巨龙传说",
+          "paint": 344,
+          "min": 0.0,
+          "max": 0.7
+        }
+      ]
+    },
+    "冬季攻势": {
+      "inputs": [
+        {
+          "name": "AWP | Redline",
+          "zh": "AWP | 红线",
+          "paint": 259,
+          "min": 0.1,
+          "max": 0.4
+        },
+        {
+          "name": "M4A1-S | Guardian",
+          "zh": "M4A1消音版 | 守护者",
+          "paint": 257,
+          "min": 0.0,
+          "max": 0.5
+        },
+        {
+          "name": "P250 | Mehndi",
+          "zh": "P250 | 曼海蒂",
+          "paint": 258,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A4 | Asiimov",
+          "zh": "M4A4 | 二西莫夫",
+          "paint": 255,
+          "min": 0.18,
+          "max": 1.0
+        },
+        {
+          "name": "Sawed-Off | The Kraken",
+          "zh": "截短霰弹枪 | 北海巨妖",
+          "paint": 256,
+          "min": 0.0,
+          "max": 0.4
+        }
+      ]
+    },
+    "左轮武器箱": {
+      "inputs": [
+        {
+          "name": "AK-47 | Point Disarray",
+          "zh": "AK-47 | 混沌点阵",
+          "paint": 506,
+          "min": 0.0,
+          "max": 0.67
+        },
+        {
+          "name": "G3SG1 | The Executioner",
+          "zh": "G3SG1 | 行刑者",
+          "paint": 511,
+          "min": 0.14,
+          "max": 0.85
+        },
+        {
+          "name": "P90 | Shapewood",
+          "zh": "P90 | 精雕木刻",
+          "paint": 516,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A4 | Royal Paladin",
+          "zh": "M4A4 | 皇家圣骑士",
+          "paint": 512,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "R8 Revolver | Fade",
+          "zh": "R8左轮手枪 | 渐变之色",
+          "paint": 522,
+          "min": 0.0,
+          "max": 0.4
+        }
+      ]
+    },
+    "野火": {
+      "inputs": [
+        {
+          "name": "AWP | Elite Build",
+          "zh": "AWP | 精英之作",
+          "paint": 525,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Desert Eagle | Kumicho Dragon",
+          "zh": "沙漠之鹰 | 大佬龙",
+          "paint": 527,
+          "min": 0.0,
+          "max": 0.76
+        },
+        {
+          "name": "Nova | Hyper Beast",
+          "zh": "新星 | 暴怒野兽",
+          "paint": 537,
+          "min": 0.0,
+          "max": 0.6
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Fuel Injector",
+          "zh": "AK-47 | 燃料喷射器",
+          "paint": 524,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "M4A4 | The Battlestar",
+          "zh": "M4A4 | 战场之星",
+          "paint": 533,
+          "min": 0.0,
+          "max": 0.64
+        }
+      ]
+    },
+    "幻彩3号": {
+      "inputs": [
+        {
+          "name": "AUG | Fleet Flock",
+          "zh": "AUG | 燕群",
+          "paint": 541,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "P250 | Asiimov",
+          "zh": "P250 | 二西莫夫",
+          "paint": 551,
+          "min": 0.1,
+          "max": 1.0
+        },
+        {
+          "name": "UMP-45 | Primal Saber",
+          "zh": "UMP-45 | 野蛮剑齿虎",
+          "paint": 556,
+          "min": 0.0,
+          "max": 0.77
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A1-S | Chantico's Fire",
+          "zh": "M4A1消音版 | 女火神之炽焰",
+          "paint": 548,
+          "min": 0.0,
+          "max": 0.99
+        },
+        {
+          "name": "PP-Bizon | Judgement of Anubis",
+          "zh": "PP-野牛 | 阿努比斯之审判",
+          "paint": 542,
+          "min": 0.0,
+          "max": 0.5
+        }
+      ]
+    },
+    "伽玛": {
+      "inputs": [
+        {
+          "name": "M4A4 | Desolate Space",
+          "zh": "M4A4 | 死寂空间",
+          "paint": 588,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "P2000 | Imperial Dragon",
+          "zh": "P2000 | 至尊威龙",
+          "paint": 591,
+          "min": 0.0,
+          "max": 0.63
+        },
+        {
+          "name": "SCAR-20 | Bloodsport",
+          "zh": "SCAR-20 | 血腥运动",
+          "paint": 597,
+          "min": 0.0,
+          "max": 0.45
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "Glock-18 | Wasteland Rebel",
+          "zh": "格洛克18型 | 荒野反叛",
+          "paint": 586,
+          "min": 0.0,
+          "max": 0.54
+        },
+        {
+          "name": "M4A1-S | Mecha Industries",
+          "zh": "M4A1消音版 | 机械工业",
+          "paint": 587,
+          "min": 0.0,
+          "max": 0.8
+        }
+      ]
+    },
+    "手套": {
+      "inputs": [
+        {
+          "name": "FAMAS | Mecha Industries",
+          "zh": "法玛斯 | 机械工业",
+          "paint": 626,
+          "min": 0.0,
+          "max": 0.5
+        },
+        {
+          "name": "P90 | Shallow Grave",
+          "zh": "P90 | 浅坟",
+          "paint": 636,
+          "min": 0.0,
+          "max": 0.75
+        },
+        {
+          "name": "Sawed-Off | Wasteland Princess",
+          "zh": "截短霰弹枪 | 荒野公主",
+          "paint": 638,
+          "min": 0.0,
+          "max": 0.7
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A4 | Buzz Kill",
+          "zh": "M4A4 | 喧嚣杀戮",
+          "paint": 632,
+          "min": 0.0,
+          "max": 0.7
+        },
+        {
+          "name": "SSG 08 | Dragonfire",
+          "zh": "SSG 08 | 炎龙之焰",
+          "paint": 624,
+          "min": 0.0,
+          "max": 0.5
+        }
+      ]
+    },
+    "光谱": {
+      "inputs": [
+        {
+          "name": "AWP | Fever Dream",
+          "zh": "AWP | 浮生如梦",
+          "paint": 640,
+          "min": 0.0,
+          "max": 0.55
+        },
+        {
+          "name": "CZ75-Auto | Xiangliu",
+          "zh": "CZ75自动型 | 相柳",
+          "paint": 643,
+          "min": 0.0,
+          "max": 0.56
+        },
+        {
+          "name": "M4A1-S | Decimator",
+          "zh": "M4A1消音版 | 毁灭者 2000",
+          "paint": 644,
+          "min": 0.0,
+          "max": 0.85
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Bloodsport",
+          "zh": "AK-47 | 血腥运动",
+          "paint": 639,
+          "min": 0.0,
+          "max": 0.45
+        },
+        {
+          "name": "USP-S | Neo-Noir",
+          "zh": "USP消音版 | 黑色魅影",
+          "paint": 653,
+          "min": 0.0,
+          "max": 0.7
+        }
+      ]
+    },
+    "“九头蛇大行动”": {
+      "inputs": [
+        {
+          "name": "Dual Berettas | Cobra Strike",
+          "zh": "双持贝瑞塔 | 毒蛇袭击",
+          "paint": 658,
+          "min": 0.0,
+          "max": 0.6
+        },
+        {
+          "name": "Galil AR | Sugar Rush",
+          "zh": "加利尔AR | ~甜甜的~",
+          "paint": 661,
+          "min": 0.0,
+          "max": 0.55
+        },
+        {
+          "name": "M4A4 | Hellfire",
+          "zh": "M4A4 | 地狱烈焰",
+          "paint": 664,
+          "min": 0.0,
+          "max": 0.5
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Oni Taiji",
+          "zh": "AWP | 鬼退治",
+          "paint": 662,
+          "min": 0.0,
+          "max": 0.5
+        },
+        {
+          "name": "Five-SeveN | Hyper Beast",
+          "zh": "FN57 | 暴怒野兽",
+          "paint": 660,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "光谱2号": {
+      "inputs": [
+        {
+          "name": "M4A1-S | Leaded Glass",
+          "zh": "M4A1消音版 | 破碎铅秋",
+          "paint": 681,
+          "min": 0.0,
+          "max": 0.7
+        },
+        {
+          "name": "PP-Bizon | High Roller",
+          "zh": "PP-野牛 | 买定离手",
+          "paint": 676,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "R8 Revolver | Llama Cannon",
+          "zh": "R8左轮手枪 | 美洲驼炮",
+          "paint": 683,
+          "min": 0.03,
+          "max": 0.7
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | The Empress",
+          "zh": "AK-47 | 皇后",
+          "paint": 675,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "P250 | See Ya Later",
+          "zh": "P250 | 生化短吻鳄",
+          "paint": 678,
+          "min": 0.0,
+          "max": 0.7
+        }
+      ]
+    },
+    "命悬一线": {
+      "inputs": [
+        {
+          "name": "AUG | Stymphalian",
+          "zh": "AUG | 湖怪鸟",
+          "paint": 690,
+          "min": 0.0,
+          "max": 0.63
+        },
+        {
+          "name": "AWP | Mortis",
+          "zh": "AWP | 死神",
+          "paint": 691,
+          "min": 0.0,
+          "max": 0.64
+        },
+        {
+          "name": "USP-S | Cortex",
+          "zh": "USP消音版 | 脑洞大开",
+          "paint": 705,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A4 | Neo-Noir",
+          "zh": "M4A4 | 黑色魅影",
+          "paint": 695,
+          "min": 0.0,
+          "max": 0.9
+        },
+        {
+          "name": "MP7 | Bloodsport",
+          "zh": "MP7 | 血腥运动",
+          "paint": 696,
+          "min": 0.0,
+          "max": 0.65
+        }
+      ]
+    },
+    "凤凰": {
+      "inputs": [
+        {
+          "name": "AK-47 | Redline",
+          "zh": "AK-47 | 红线",
+          "paint": 282,
+          "min": 0.1,
+          "max": 0.7
+        },
+        {
+          "name": "Nova | Antique",
+          "zh": "新星 | 古董枪",
+          "paint": 286,
+          "min": 0.0,
+          "max": 0.3
+        },
+        {
+          "name": "P90 | Trigon",
+          "zh": "P90 | 三角",
+          "paint": 283,
+          "min": 0.08,
+          "max": 0.75
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AUG | Chameleon",
+          "zh": "AUG | 变色龙",
+          "paint": 280,
+          "min": 0.0,
+          "max": 0.5
+        },
+        {
+          "name": "AWP | Asiimov",
+          "zh": "AWP | 二西莫夫",
+          "paint": 279,
+          "min": 0.18,
+          "max": 1.0
+        }
+      ]
+    },
+    "地平线": {
+      "inputs": [
+        {
+          "name": "FAMAS | Eye of Athena",
+          "zh": "法玛斯 | 雅典娜之眼",
+          "paint": 723,
+          "min": 0.0,
+          "max": 0.7
+        },
+        {
+          "name": "M4A1-S | Nightmare",
+          "zh": "M4A1消音版 | 梦魇",
+          "paint": 714,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Sawed-Off | Devourer",
+          "zh": "截短霰弹枪 | 吞噬",
+          "paint": 720,
+          "min": 0.0,
+          "max": 0.8
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Neon Rider",
+          "zh": "AK-47 | 霓虹骑士",
+          "paint": 707,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "Desert Eagle | Code Red",
+          "zh": "沙漠之鹰 | 红色代号",
+          "paint": 711,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "头号特训": {
+      "inputs": [
+        {
+          "name": "Desert Eagle | Mecha Industries",
+          "zh": "沙漠之鹰 | 机械工业",
+          "paint": 805,
+          "min": 0.0,
+          "max": 0.6
+        },
+        {
+          "name": "MP5-SD | Phosphor",
+          "zh": "MP5-SD | 磷光体",
+          "paint": 810,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "UMP-45 | Momentum",
+          "zh": "UMP-45 | 动量",
+          "paint": 802,
+          "min": 0.0,
+          "max": 0.5
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Asiimov",
+          "zh": "AK-47 | 二西莫夫",
+          "paint": 801,
+          "min": 0.05,
+          "max": 0.7
+        },
+        {
+          "name": "AWP | Neo-Noir",
+          "zh": "AWP | 黑色魅影",
+          "paint": 803,
+          "min": 0.0,
+          "max": 0.5
+        }
+      ]
+    },
+    "棱彩": {
+      "inputs": [
+        {
+          "name": "AUG | Momentum",
+          "zh": "AUG | 动量",
+          "paint": 845,
+          "min": 0.05,
+          "max": 1.0
+        },
+        {
+          "name": "R8 Revolver | Skull Crusher",
+          "zh": "R8左轮手枪 | 头骨粉碎者",
+          "paint": 843,
+          "min": 0.25,
+          "max": 0.8
+        },
+        {
+          "name": "XM1014 | Incinegator",
+          "zh": "XM1014 | 焚烬之鳄",
+          "paint": 850,
+          "min": 0.14,
+          "max": 0.65
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "Five-SeveN | Angry Mob",
+          "zh": "FN57 | 怒氓",
+          "paint": 837,
+          "min": 0.0,
+          "max": 0.7
+        },
+        {
+          "name": "M4A4 | The Emperor",
+          "zh": "M4A4 | 皇帝",
+          "paint": 844,
+          "min": 0.0,
+          "max": 0.8
+        }
+      ]
+    },
+    "“裂网大行动”": {
+      "inputs": [
+        {
+          "name": "SG 553 | Colony IV",
+          "zh": "SG 553 | 四号栖息地",
+          "paint": 897,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "SSG 08 | Bloodshot",
+          "zh": "SSG 08 | 喋血战士",
+          "paint": 899,
+          "min": 0.14,
+          "max": 0.6
+        },
+        {
+          "name": "Tec-9 | Decimator",
+          "zh": "Tec-9 | 屠杀者",
+          "paint": 889,
+          "min": 0.0,
+          "max": 0.75
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Containment Breach",
+          "zh": "AWP | 冲出重围",
+          "paint": 887,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "MAC-10 | Stalker",
+          "zh": "MAC-10 | 潜行者",
+          "paint": 898,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "反恐精英20周年": {
+      "inputs": [
+        {
+          "name": "AUG | Death by Puppy",
+          "zh": "AUG | 汪之萌杀",
+          "paint": 913,
+          "min": 0.0,
+          "max": 0.4
+        },
+        {
+          "name": "MP9 | Hydra",
+          "zh": "MP9 | 九头蛇",
+          "paint": 910,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "P90 | Nostalgia",
+          "zh": "P90 | 往日行动",
+          "paint": 911,
+          "min": 0.0,
+          "max": 0.57
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Wildfire",
+          "zh": "AWP | 野火",
+          "paint": 917,
+          "min": 0.01,
+          "max": 0.7
+        },
+        {
+          "name": "FAMAS | Commemoration",
+          "zh": "法玛斯 | 纪念碑",
+          "paint": 919,
+          "min": 0.0,
+          "max": 0.5
+        }
+      ]
+    },
+    "棱彩2号": {
+      "inputs": [
+        {
+          "name": "AK-47 | Phantom Disruptor",
+          "zh": "AK-47 | 幻影破坏者",
+          "paint": 941,
+          "min": 0.0,
+          "max": 0.65
+        },
+        {
+          "name": "MAC-10 | Disco Tech",
+          "zh": "MAC-10 | 渐变迪斯科",
+          "paint": 947,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "MAG-7 | Justice",
+          "zh": "MAG-7 | 正义",
+          "paint": 948,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "Glock-18 | Bullet Queen",
+          "zh": "格洛克18型 | 子弹皇后",
+          "paint": 957,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "M4A1-S | Player Two",
+          "zh": "M4A1消音版 | 二号玩家",
+          "paint": 946,
+          "min": 0.0,
+          "max": 0.84
+        }
+      ]
+    },
+    "裂空武器箱": {
+      "inputs": [
+        {
+          "name": "Glock-18 | Vogue",
+          "zh": "格洛克18型 | 摩登时代",
+          "paint": 963,
+          "min": 0.0,
+          "max": 0.75
+        },
+        {
+          "name": "M4A4 | Tooth Fairy",
+          "zh": "M4A4 | 齿仙",
+          "paint": 971,
+          "min": 0.0,
+          "max": 0.73
+        },
+        {
+          "name": "XM1014 | Entombed",
+          "zh": "XM1014 | 埋葬之影",
+          "paint": 970,
+          "min": 0.0,
+          "max": 0.5
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Legion of Anubis",
+          "zh": "AK-47 | 阿努比斯军团",
+          "paint": 959,
+          "min": 0.0,
+          "max": 0.7
+        },
+        {
+          "name": "Desert Eagle | Printstream",
+          "zh": "沙漠之鹰 | 印花集",
+          "paint": 962,
+          "min": 0.0,
+          "max": 0.8
+        }
+      ]
+    },
+    "“狂牙大行动”": {
+      "inputs": [
+        {
+          "name": "Five-SeveN | Fairy Tale",
+          "zh": "FN57 | 童话城堡",
+          "paint": 979,
+          "min": 0.02,
+          "max": 0.9
+        },
+        {
+          "name": "M4A4 | Cyber Security",
+          "zh": "M4A4 | 赛博",
+          "paint": 985,
+          "min": 0.0,
+          "max": 0.98
+        },
+        {
+          "name": "USP-S | Monster Mashup",
+          "zh": "USP消音版 | 小绿怪",
+          "paint": 991,
+          "min": 0.0,
+          "max": 0.7
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "Glock-18 | Neo-Noir",
+          "zh": "格洛克18型 | 黑色魅影",
+          "paint": 988,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "M4A1-S | Printstream",
+          "zh": "M4A1消音版 | 印花集",
+          "paint": 984,
+          "min": 0.0,
+          "max": 0.8
+        }
+      ]
+    },
+    "蛇噬": {
+      "inputs": [
+        {
+          "name": "Galil AR | Chromatic Aberration",
+          "zh": "加利尔AR | 迷人眼",
+          "paint": 1038,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "MP9 | Food Chain",
+          "zh": "MP9 | 爆裂食物链",
+          "paint": 1037,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "XM1014 | XOXO",
+          "zh": "XM1014 | 要抱抱",
+          "paint": 1046,
+          "min": 0.0,
+          "max": 0.9
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A4 | In Living Color",
+          "zh": "M4A4 | 活色生香",
+          "paint": 1041,
+          "min": 0.0,
+          "max": 0.79
+        },
+        {
+          "name": "USP-S | The Traitor",
+          "zh": "USP消音版 | 倒吊人",
+          "paint": 1040,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "“激流大行动”": {
+      "inputs": [
+        {
+          "name": "Glock-18 | Snack Attack",
+          "zh": "格洛克18型 | 零食派对",
+          "paint": 1100,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "MAC-10 | Toybox",
+          "zh": "MAC-10 | 玩具盒子",
+          "paint": 1098,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "SSG 08 | Turbo Peek",
+          "zh": "SSG 08 | 速度激情",
+          "paint": 1101,
+          "min": 0.0,
+          "max": 0.6
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Leet Museo",
+          "zh": "AK-47 | 抽象派 1337",
+          "paint": 1087,
+          "min": 0.0,
+          "max": 0.65
+        },
+        {
+          "name": "Desert Eagle | Ocean Drive",
+          "zh": "沙漠之鹰 | 纵横波涛",
+          "paint": 1090,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "猎杀者": {
+      "inputs": [
+        {
+          "name": "M4A1-S | Atomic Alloy",
+          "zh": "M4A1消音版 | 原子合金",
+          "paint": 301,
+          "min": 0.0,
+          "max": 0.9
+        },
+        {
+          "name": "SCAR-20 | Cyrex",
+          "zh": "SCAR-20 | 次时代",
+          "paint": 312,
+          "min": 0.0,
+          "max": 0.5
+        },
+        {
+          "name": "USP-S | Caiman",
+          "zh": "USP消音版 | 凯门鳄",
+          "paint": 339,
+          "min": 0.0,
+          "max": 0.4
+        },
+        {
+          "name": "USP-S | Orion",
+          "zh": "USP消音版 | 猎户",
+          "paint": 313,
+          "min": 0.0,
+          "max": 0.5
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Vulcan",
+          "zh": "AK-47 | 火神",
+          "paint": 302,
+          "min": 0.0,
+          "max": 0.9
+        },
+        {
+          "name": "M4A4 | Desert-Strike",
+          "zh": "M4A4 | 沙漠精英",
+          "paint": 336,
+          "min": 0.0,
+          "max": 0.7
+        }
+      ]
+    },
+    "梦魇": {
+      "inputs": [
+        {
+          "name": "Dual Berettas | Melondrama",
+          "zh": "双持贝瑞塔 | 瓜瓜",
+          "paint": 1126,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "FAMAS | Rapid Eye Movement",
+          "zh": "法玛斯 | 目皆转睛",
+          "paint": 1127,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "MP7 | Abyssal Apparition",
+          "zh": "MP7 | 幽幻深渊",
+          "paint": 1133,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Nightwish",
+          "zh": "AK-47 | 夜愿",
+          "paint": 1141,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "MP9 | Starlight Protector",
+          "zh": "MP9 | 星使",
+          "paint": 1134,
+          "min": 0.0,
+          "max": 0.8
+        }
+      ]
+    },
+    "反冲": {
+      "inputs": [
+        {
+          "name": "AK-47 | Ice Coaled",
+          "zh": "AK-47 | 可燃冰",
+          "paint": 1143,
+          "min": 0.0,
+          "max": 0.77
+        },
+        {
+          "name": "P250 | Visions",
+          "zh": "P250 | 迷人幻象",
+          "paint": 1153,
+          "min": 0.0,
+          "max": 0.7
+        },
+        {
+          "name": "Sawed-Off | Kiss♥Love",
+          "zh": "截短霰弹枪 | 么么",
+          "paint": 1155,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Chromatic Aberration",
+          "zh": "AWP | 迷人眼",
+          "paint": 1144,
+          "min": 0.0,
+          "max": 0.7
+        },
+        {
+          "name": "USP-S | Printstream",
+          "zh": "USP消音版 | 印花集",
+          "paint": 1142,
+          "min": 0.0,
+          "max": 0.85
+        }
+      ]
+    },
+    "变革": {
+      "inputs": [
+        {
+          "name": "AWP | Duality",
+          "zh": "AWP | 金粉肆蛇",
+          "paint": 1222,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "P2000 | Wicked Sick",
+          "zh": "P2000 | 变态杀戮",
+          "paint": 1224,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "UMP-45 | Wild Child",
+          "zh": "UMP-45 | 野孩子",
+          "paint": 1236,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Head Shot",
+          "zh": "AK-47 | 一发入魂",
+          "paint": 1221,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "M4A4 | Temukau",
+          "zh": "M4A4 | 反冲精英",
+          "paint": 1228,
+          "min": 0.0,
+          "max": 0.8
+        }
+      ]
+    },
+    "千瓦": {
+      "inputs": [
+        {
+          "name": "M4A1-S | Black Lotus",
+          "zh": "M4A1消音版 | 黑莲花",
+          "paint": 1166,
+          "min": 0.0,
+          "max": 0.7
+        },
+        {
+          "name": "USP-S | Jawbreaker",
+          "zh": "USP消音版 | 破颚者",
+          "paint": 1173,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Zeus x27 | Olympus",
+          "zh": "宙斯x27电击枪 | 奥林匹斯",
+          "paint": 1172,
+          "min": 0.0,
+          "max": 0.67
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Inheritance",
+          "zh": "AK-47 | 传承",
+          "paint": 1171,
+          "min": 0.0,
+          "max": 0.797346
+        },
+        {
+          "name": "AWP | Chrome Cannon",
+          "zh": "AWP | 镀铬大炮",
+          "paint": 1170,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "画廊": {
+      "inputs": [
+        {
+          "name": "AK-47 | The Outsiders",
+          "zh": "AK-47 | 局外人",
+          "paint": 113,
+          "min": 0.0,
+          "max": 0.9
+        },
+        {
+          "name": "P250 | Epicenter",
+          "zh": "P250 | 震中",
+          "paint": 130,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "UMP-45 | Neo-Noir",
+          "zh": "UMP-45 | 黑色魅影",
+          "paint": 131,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "Glock-18 | Gold Toof",
+          "zh": "格洛克18型 | 大金牙",
+          "paint": 129,
+          "min": 0.0,
+          "max": 0.730496
+        },
+        {
+          "name": "M4A1-S | Vaporwave",
+          "zh": "M4A1消音版 | 蒸汽波",
+          "paint": 106,
+          "min": 0.0,
+          "max": 0.597321
+        }
+      ]
+    },
+    "热潮": {
+      "inputs": [
+        {
+          "name": "AK-47 | Searing Rage",
+          "zh": "AK-47 | 灼心怒焰",
+          "paint": 1207,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Glock-18 | Shinobu",
+          "zh": "格洛克18型 | 忍瞳",
+          "paint": 1208,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "UMP-45 | K.O. Factory",
+          "zh": "UMP-45 | K.O.工厂",
+          "paint": 1194,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Printstream",
+          "zh": "AWP | 印花集",
+          "paint": 1206,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "FAMAS | Bad Trip",
+          "zh": "法玛斯 | 幻灭之旅",
+          "paint": 1184,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "创世纪": {
+      "inputs": [
+        {
+          "name": "AWP | Ice Coaled",
+          "zh": "AWP | 可燃冰",
+          "paint": 1346,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Glock-18 | Mirror Mosaic",
+          "zh": "格洛克18型 | 镜面马赛克",
+          "paint": 1348,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "MP7 | Smoking Kills",
+          "zh": "MP7 | 吸烟有害健康",
+          "paint": 1354,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | The Oligarch",
+          "zh": "AK-47 | 流金王朝",
+          "paint": 1352,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "M4A4 | Full Throttle",
+          "zh": "M4A4 | 破浪狂飙",
+          "paint": 1353,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "毁灭之手终端机": {
+      "inputs": [
+        {
+          "name": "AK-47 | Crane Flight",
+          "zh": "AK-47 | 翔鹤",
+          "paint": 1425,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "P250 | Kintsugi",
+          "zh": "P250 | 金缮",
+          "paint": 1420,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "P90 | Deathgaze",
+          "zh": "P90 | 美杜莎之视",
+          "paint": 1419,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Queen's Gambit",
+          "zh": "AWP | 后翼弃兵",
+          "paint": 1422,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Glock-18 | Fully Tuned",
+          "zh": "格洛克18型 | 巅峰状态",
+          "paint": 1421,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "突围": {
+      "inputs": [
+        {
+          "name": "Desert Eagle | Conspiracy",
+          "zh": "沙漠之鹰 | 阴谋者",
+          "paint": 351,
+          "min": 0.0,
+          "max": 0.3
+        },
+        {
+          "name": "Five-SeveN | Fowl Play",
+          "zh": "FN57 | 狩猎利器",
+          "paint": 352,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Glock-18 | Water Elemental",
+          "zh": "格洛克18型 | 水灵",
+          "paint": 353,
+          "min": 0.0,
+          "max": 0.7
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A1-S | Cyrex",
+          "zh": "M4A1消音版 | 次时代",
+          "paint": 360,
+          "min": 0.0,
+          "max": 0.5
+        },
+        {
+          "name": "P90 | Asiimov",
+          "zh": "P90 | 二西莫夫",
+          "paint": 359,
+          "min": 0.0,
+          "max": 0.92
+        }
+      ]
+    },
+    "先锋": {
+      "inputs": [
+        {
+          "name": "P250 | Cartel",
+          "zh": "P250 | 卡特尔",
+          "paint": 388,
+          "min": 0.0,
+          "max": 0.75
+        },
+        {
+          "name": "SCAR-20 | Cardiac",
+          "zh": "SCAR-20 | 心脏打击",
+          "paint": 391,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "XM1014 | Tranquility",
+          "zh": "XM1014 | 宁静",
+          "paint": 393,
+          "min": 0.0,
+          "max": 0.5
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Wasteland Rebel",
+          "zh": "AK-47 | 荒野反叛",
+          "paint": 380,
+          "min": 0.05,
+          "max": 0.7
+        },
+        {
+          "name": "P2000 | Fire Elemental",
+          "zh": "P2000 | 火灵",
+          "paint": 389,
+          "min": 0.0,
+          "max": 0.6
+        }
+      ]
+    },
+    "幻彩": {
+      "inputs": [
+        {
+          "name": "AK-47 | Cartel",
+          "zh": "AK-47 | 卡特尔",
+          "paint": 394,
+          "min": 0.0,
+          "max": 0.75
+        },
+        {
+          "name": "M4A4 | 龍王 (Dragon King)",
+          "zh": "M4A4 | 龙王",
+          "paint": 400,
+          "min": 0.0,
+          "max": 0.75
+        },
+        {
+          "name": "P250 | Muertos",
+          "zh": "P250 | 死亡轮回",
+          "paint": 404,
+          "min": 0.0,
+          "max": 0.6
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Man-o'-war",
+          "zh": "AWP | 无畏战神",
+          "paint": 395,
+          "min": 0.1,
+          "max": 0.2
+        },
+        {
+          "name": "Galil AR | Chatterbox",
+          "zh": "加利尔AR | 喧闹骷髅",
+          "paint": 398,
+          "min": 0.35,
+          "max": 0.85
+        }
+      ]
+    },
+    "幻彩2号": {
+      "inputs": [
+        {
+          "name": "FAMAS | Djinn",
+          "zh": "法玛斯 | 爱神",
+          "paint": 429,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Five-SeveN | Monkey Business",
+          "zh": "FN57 | 耍猴把戏",
+          "paint": 427,
+          "min": 0.1,
+          "max": 0.9
+        },
+        {
+          "name": "Galil AR | Eco",
+          "zh": "加利尔AR | 经济",
+          "paint": 428,
+          "min": 0.1,
+          "max": 0.85
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A1-S | Hyper Beast",
+          "zh": "M4A1消音版 | 暴怒野兽",
+          "paint": 430,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "MAC-10 | Neon Rider",
+          "zh": "MAC-10 | 霓虹骑士",
+          "paint": 433,
+          "min": 0.0,
+          "max": 0.45
+        }
+      ]
+    },
+    "弯曲猎手": {
+      "inputs": [
+        {
+          "name": "CZ75-Auto | Yellow Jacket",
+          "zh": "CZ75自动型 | 黄夹克",
+          "paint": 476,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "MP7 | Nemesis",
+          "zh": "MP7 | 复仇者",
+          "paint": 481,
+          "min": 0.0,
+          "max": 0.32
+        },
+        {
+          "name": "SG 553 | Cyrex",
+          "zh": "SG 553 | 次时代",
+          "paint": 487,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Aquamarine Revenge",
+          "zh": "AK-47 | 深海复仇",
+          "paint": 474,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "AWP | Hyper Beast",
+          "zh": "AWP | 暴怒野兽",
+          "paint": 475,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "暗影": {
+      "inputs": [
+        {
+          "name": "AK-47 | Frontside Misty",
+          "zh": "AK-47 | 前线迷雾",
+          "paint": 490,
+          "min": 0.02,
+          "max": 0.87
+        },
+        {
+          "name": "G3SG1 | Flux",
+          "zh": "G3SG1 | 弗卢克斯",
+          "paint": 493,
+          "min": 0.0,
+          "max": 0.9
+        },
+        {
+          "name": "SSG 08 | Big Iron",
+          "zh": "SSG 08 | 巨铁",
+          "paint": 503,
+          "min": 0.0,
+          "max": 0.64
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A1-S | Golden Coil",
+          "zh": "M4A1消音版 | 金蛇缠绕",
+          "paint": 497,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "USP-S | Kill Confirmed",
+          "zh": "USP消音版 | 枪响人亡",
+          "paint": 504,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "2021炙热沙城II": {
+      "inputs": [
+        {
+          "name": "SSG 08 | Death Strike",
+          "zh": "SSG 08 | 致命一击",
+          "paint": 1052,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "UMP-45 | Fade",
+          "zh": "UMP-45 | 渐变之色",
+          "paint": 879,
+          "min": 0.0,
+          "max": 0.08
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Gold Arabesque",
+          "zh": "AK-47 | 黄金藤蔓",
+          "paint": 921,
+          "min": 0.0,
+          "max": 0.7
+        }
+      ]
+    },
+    "电竞2013": {
+      "inputs": [
+        {
+          "name": "AK-47 | Red Laminate",
+          "zh": "AK-47 | 红色层压板",
+          "paint": 14,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "AWP | BOOM",
+          "zh": "AWP | *嘣*",
+          "paint": 174,
+          "min": 0.06,
+          "max": 0.28
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "P90 | Death by Kitty",
+          "zh": "P90 | 喵之萌杀",
+          "paint": 156,
+          "min": 0.08,
+          "max": 0.32
+        }
+      ]
+    },
+    "电竞2013冬季": {
+      "inputs": [
+        {
+          "name": "AWP | Electric Hive",
+          "zh": "AWP | 电子蜂巢",
+          "paint": 227,
+          "min": 0.0,
+          "max": 0.4
+        },
+        {
+          "name": "Desert Eagle | Cobalt Disruption",
+          "zh": "沙漠之鹰 | 钴蓝禁锢",
+          "paint": 231,
+          "min": 0.0,
+          "max": 0.2
+        },
+        {
+          "name": "FAMAS | Afterimage",
+          "zh": "法玛斯 | 残影",
+          "paint": 154,
+          "min": 0.02,
+          "max": 0.4
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A4 | X-Ray",
+          "zh": "M4A4 | X 射线",
+          "paint": 215,
+          "min": 0.0,
+          "max": 0.3
+        }
+      ]
+    },
+    "电竞2014夏季": {
+      "inputs": [
+        {
+          "name": "AUG | Bengal Tiger",
+          "zh": "AUG | 孟加拉猛虎",
+          "paint": 9,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "AWP | Corticera",
+          "zh": "AWP | 珊瑚树",
+          "paint": 181,
+          "min": 0.06,
+          "max": 0.3
+        },
+        {
+          "name": "Nova | Bloomstick",
+          "zh": "新星 | 樱花之绚烂",
+          "paint": 62,
+          "min": 0.06,
+          "max": 0.8
+        },
+        {
+          "name": "P2000 | Corticera",
+          "zh": "P2000 | 珊瑚树",
+          "paint": 184,
+          "min": 0.06,
+          "max": 0.3
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Jaguar",
+          "zh": "AK-47 | 美洲猛虎",
+          "paint": 316,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "M4A4 | Bullet Rain",
+          "zh": "M4A4 | 弹雨",
+          "paint": 155,
+          "min": 0.02,
+          "max": 0.46
+        }
+      ]
+    },
+    "伽玛2号": {
+      "inputs": [
+        {
+          "name": "AUG | Syd Mead",
+          "zh": "AUG | 席德.米德",
+          "paint": 601,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "MP9 | Airlock",
+          "zh": "MP9 | 气密",
+          "paint": 609,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Tec-9 | Fuel Injector",
+          "zh": "Tec-9 | 燃料喷射器",
+          "paint": 614,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Neon Revolution",
+          "zh": "AK-47 | 霓虹革命",
+          "paint": 600,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "FAMAS | Roll Cage",
+          "zh": "法玛斯 | 防滚架",
+          "paint": 604,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "神魔": {
+      "inputs": [
+        {
+          "name": "M4A4 | Poseidon",
+          "zh": "M4A4 | 波塞冬",
+          "paint": 449,
+          "min": 0.0,
+          "max": 0.33
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Medusa",
+          "zh": "AWP | 美杜莎",
+          "paint": 446,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "平面设计": {
+      "inputs": [
+        {
+          "name": "AUG | Lil' Pig",
+          "zh": "AUG | 小猪猪",
+          "paint": 173,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "Desert Eagle | Starcade",
+          "zh": "沙漠之鹰 | 星尘拱廊",
+          "paint": 938,
+          "min": 0.0,
+          "max": 0.75
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | CMYK",
+          "zh": "AWP | CMYK",
+          "paint": 163,
+          "min": 0.0,
+          "max": 0.8
+        }
+      ]
+    },
+    "旭日": {
+      "inputs": [
+        {
+          "name": "AK-47 | Hydroponic",
+          "zh": "AK-47 | 水栽竹",
+          "paint": 456,
+          "min": 0.0,
+          "max": 0.8
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AUG | Akihabara Accept",
+          "zh": "AUG | 秋叶原之选",
+          "paint": 455,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "2021荒漠迷城": {
+      "inputs": [
+        {
+          "name": "Desert Eagle | Fennec Fox",
+          "zh": "沙漠之鹰 | 沙漠之狐",
+          "paint": 764,
+          "min": 0.0,
+          "max": 0.8
+        },
+        {
+          "name": "MP5-SD | Oxide Oasis",
+          "zh": "MP5-SD | 幻化绿洲",
+          "paint": 923,
+          "min": 0.0,
+          "max": 0.55
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Desert Hydra",
+          "zh": "AWP | 九头金蛇",
+          "paint": 819,
+          "min": 0.0,
+          "max": 0.6
+        }
+      ]
+    },
+    "挪威人": {
+      "inputs": [
+        {
+          "name": "Negev | Mjölnir",
+          "zh": "内格夫 | 雷神之锤",
+          "paint": 763,
+          "min": 0.0,
+          "max": 0.6
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Gungnir",
+          "zh": "AWP | 永恒之枪",
+          "paint": 756,
+          "min": 0.0,
+          "max": 0.6
+        }
+      ]
+    },
+    "远古": {
+      "inputs": [
+        {
+          "name": "AK-47 | Panthera onca",
+          "zh": "AK-47 | 美洲豹",
+          "paint": 1018,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "P90 | Run and Hide",
+          "zh": "P90 | 豹走",
+          "paint": 1000,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A1-S | Welcome to the Jungle",
+          "zh": "M4A1消音版 | 冒险家乐园",
+          "paint": 1001,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "控制": {
+      "inputs": [
+        {
+          "name": "M4A1-S | Blue Phosphor",
+          "zh": "M4A1消音版 | 澜磷",
+          "paint": 1017,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "USP-S | Target Acquired",
+          "zh": "USP消音版 | 锁定",
+          "paint": 1027,
+          "min": 0.0,
+          "max": 0.5
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Fade",
+          "zh": "AWP | 渐变之色",
+          "paint": 1026,
+          "min": 0.0,
+          "max": 0.08
+        }
+      ]
+    },
+    "浩劫": {
+      "inputs": [
+        {
+          "name": "AWP | Silk Tiger",
+          "zh": "AWP | 锦虎",
+          "paint": 1029,
+          "min": 0.0,
+          "max": 0.6
+        },
+        {
+          "name": "MAC-10 | Hot Snakes",
+          "zh": "MAC-10 | 狂蟒之灾",
+          "paint": 1009,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | X-Ray",
+          "zh": "AK-47 | X 射线",
+          "paint": 1004,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "2024死亡游乐园": {
+      "inputs": [
+        {
+          "name": "AWP | Crakow!",
+          "zh": "AWP | 克拉考",
+          "paint": 137,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Zeus x27 | Dragon Snore",
+          "zh": "宙斯x27电击枪 | 鼾龙传说",
+          "paint": 292,
+          "min": 0.0,
+          "max": 0.8
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | B the Monster",
+          "zh": "AK-47 | 怪兽在B",
+          "paint": 142,
+          "min": 0.0,
+          "max": 0.8
+        }
+      ]
+    },
+    "狩猎运动": {
+      "inputs": [
+        {
+          "name": "Galil AR | Rainbow Spoon",
+          "zh": "加利尔AR | 彩虹勺",
+          "paint": 1178,
+          "min": 0.0,
+          "max": 0.554422
+        },
+        {
+          "name": "Glock-18 | AXIA",
+          "zh": "格洛克18型 | AXIA",
+          "paint": 832,
+          "min": 0.0,
+          "max": 0.7
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A1-S | Fade",
+          "zh": "M4A1消音版 | 渐变之色",
+          "paint": 1177,
+          "min": 0.0,
+          "max": 0.08
+        }
+      ]
+    },
+    "谍影": {
+      "inputs": [
+        {
+          "name": "M4A1-S | Fatal Glitch",
+          "zh": "M4A1消音版 | 致命故障",
+          "paint": 1476,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "USP-S | Spiral Glitch",
+          "zh": "USP消音版 | 眩流",
+          "paint": 1451,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | AUTOEXEC",
+          "zh": "AK-47 | AUTOEXEC",
+          "paint": 1449,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Glock-18 | Ghost Protocol",
+          "zh": "格洛克18型 | 幽灵协议",
+          "paint": 1450,
+          "min": 0.0,
+          "max": 0.9
+        }
+      ]
+    },
+    "圣马克镇": {
+      "inputs": [
+        {
+          "name": "MP9 | Wild Lily",
+          "zh": "MP9 | 野百合",
+          "paint": 734,
+          "min": 0.0,
+          "max": 0.7
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AK-47 | Wild Lotus",
+          "zh": "AK-47 | 野荷",
+          "paint": 724,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "2025列车停放站": {
+      "inputs": [
+        {
+          "name": "M4A4 | Hellish",
+          "zh": "M4A4 | 炼狱之火",
+          "paint": 1209,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "MP9 | Latte Rush",
+          "zh": "MP9 | 首冲拿铁",
+          "paint": 1211,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | LongDog",
+          "zh": "AWP | 灵缇",
+          "paint": 1213,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    },
+    "2021殒命大厦": {
+      "inputs": [
+        {
+          "name": "Five-SeveN | Fall Hazard",
+          "zh": "FN57 | 坠落危险",
+          "paint": 1082,
+          "min": 0.01,
+          "max": 0.52
+        },
+        {
+          "name": "SG 553 | Hazard Pay",
+          "zh": "SG 553 | 玩命职场",
+          "paint": 1084,
+          "min": 0.0,
+          "max": 0.48
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "M4A1-S | Imminent Danger",
+          "zh": "M4A1消音版 | 紧迫危机",
+          "paint": 1073,
+          "min": 0.0,
+          "max": 0.8
+        }
+      ]
+    },
+    "军火交易": {
+      "inputs": [
+        {
+          "name": "AK-47 | Case Hardened",
+          "zh": "AK-47 | 表面淬火",
+          "paint": 44,
+          "min": 0.0,
+          "max": 1.0
+        },
+        {
+          "name": "Desert Eagle | Hypnotic",
+          "zh": "沙漠之鹰 | 蛊惑之色",
+          "paint": 61,
+          "min": 0.0,
+          "max": 0.08
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "AWP | Lightning Strike",
+          "zh": "AWP | 雷击",
+          "paint": 51,
+          "min": 0.0,
+          "max": 0.08
+        }
+      ]
+    },
+    "军火交易2号": {
+      "inputs": [
+        {
+          "name": "P90 | Cold Blooded",
+          "zh": "P90 | 冷血杀手",
+          "paint": 67,
+          "min": 0.0,
+          "max": 0.08
+        },
+        {
+          "name": "USP-S | Serum",
+          "zh": "USP消音版 | 血清",
+          "paint": 221,
+          "min": 0.0,
+          "max": 0.25
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "SSG 08 | Blood in the Water",
+          "zh": "SSG 08 | 水中之血",
+          "paint": 222,
+          "min": 0.06,
+          "max": 0.2
+        }
+      ]
+    },
+    "军火交易3号": {
+      "inputs": [
+        {
+          "name": "CZ75-Auto | The Fuschia Is Now",
+          "zh": "CZ75自动型 | 梅红时刻",
+          "paint": 269,
+          "min": 0.0,
+          "max": 0.4
+        },
+        {
+          "name": "P250 | Undertow",
+          "zh": "P250 | 暗潮",
+          "paint": 271,
+          "min": 0.0,
+          "max": 0.2
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "CZ75-Auto | Victoria",
+          "zh": "CZ75自动型 | 维多利亚",
+          "paint": 270,
+          "min": 0.0,
+          "max": 0.75
+        }
+      ]
+    }
+  }
+}

@@ -1,26 +1,24 @@
 ---
 name: cs2-tradeup-ev
-description: Evaluate an explicit CS2 trade-up scenario with five or ten inputs, normalized wear, expected value and loss probability, or look up ECOSteam asking prices for a specified market and float range. 适用于已给定的 CS2 汰换配方估值和 ECO 细磨损查价。
+description: Search CS2 five-red knife and glove or ten-pink trade-up recipes, calculate wear and expected return, or check ECOSteam listings. 用于 ECO-lianjinlao 五红刀套、十粉上红、自动配炉、指定方案估值和 ECO 磨损分档查价。
 ---
 
-# CS2 汰换估值
+# ECO-lianjinlao
 
-以下相对路径以本技能目录为基准。区分离线估值和联网查价。仅在用户要求查行情时访问 ECO。不要请求用户在对话里粘贴私钥、令牌或登录信息。
+按任务选择脚本。下面的相对路径以本技能目录为基准。需要字段、估算与搜索限制时读 [模型说明](model.md)。
 
-## 评估给定方案
+## 搜索配方
 
-用 `python -X utf8 scripts/evaluate.py examples/demo.json` 运行虚构示例。分析实际方案时把参数换成用户提供的 JSON 文件。读取 [字段与口径](model.md) 核对输入、概率和报价。价格要用同一币种。不要把样例中的概率或价格套到真实配方。
+- 用户要五红刀套时选 `gold`，十粉上红选 `pink`。用 `python -X utf8 scripts/auto_recipe.py pink --list` 查看当前目录的可用池名。
+- 说明或试用时用 `python -X utf8 scripts/auto_recipe.py pink --demo --count 2`。仅供演示，价格是虚构的。
+- 用户提供行情快照时，用 `--snapshot 文件路径` 代替 `--demo`。仅当用户要实时行情且本机有 ECO 授权时使用 `--live --pools "反冲,蛇噬"`。五红示例为 `gold --live --pools "死手,二代,三代,猎杀"`。
+- 用 `--budget` 设单炉预算，`--count` 设炉数，`--sort` 支持 roi、profit、risk、cost。按需要保存到新的 HTML 或 JSON 文件，避免覆盖已有结果。
+- 只将 `plan` 视为可连续使用的方案，`alternatives` 可能重料。报告注明来源、采价时间、费用假设、配比、成本、净期望、差额和亏损概率。若使用剪枝或报价有缺口，需说明范围。不要声称全市场最优或保证成交。
 
-计算器不判断汰换资格，不内置收藏品和相位概率。先核实材料可用性、各皮肤的磨损上下界和完整产物清单。若缺少任一结果或相关报价，说明缺口，不能把缺价置零或只给剩余分支重新分配概率。对未验证的假设明确标注情景估算。
+## 单炉和单品
 
-报告成本、扣费后期望、差额、ROI、亏损概率和各分支的磨损。把期望与单次结果分开说明。接近品相边界时标出精度风险。
+已给出完整的材料、产物、概率、价格时，用 `python -X utf8 scripts/evaluate.py examples/demo.json` 中的文件参数替换为实际方案。缺价分支不能按零填补或重新分配概率。
 
-## 查询 ECO 在售报价
+查询单一市场可用 `python -X utf8 scripts/eco_quotes.py "M4A4 | In Living Color (Minimal Wear)" 0.10 0.11`。报告有效样本数和时间。
 
-使用者自行在本机配置 `ECO_PARTNER_ID` 和 `ECO_KEY_FILE` 后，可用以下命令查询一个英文市场全名。不要打印环境变量或读取私钥内容到对话。
-
-```sh
-python -X utf8 scripts/eco_quotes.py "M4A4 | In Living Color (Minimal Wear)" 0.10 0.11
-```
-
-报告 UTC 查询时间、区间、有效样本数与价格。查无结果或分页不完整时保留缺价。挂单可能变动。同一市场的不同涂装编号应分别核实，不能据此推断稀有相位概率。查询不含购买、出售或执行汰换。
+联网前由使用者在本机配置 `ECO_PARTNER_ID` 和 `ECO_KEY_FILE`，并安装 requirements.txt。不要在对话中索取、读取或展示密钥。程序只读查价，不代为买卖或执行汰换。

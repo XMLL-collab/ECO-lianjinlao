@@ -1,4 +1,5 @@
 """Query one ECOSteam listing market. Only the read-only SellGoodsList endpoint is used."""
+
 import argparse
 import base64
 import json
@@ -31,8 +32,9 @@ def make_client():
         signature = key.sign(canonical(body).encode(), padding.PKCS1v15(), hashes.SHA256())
         body["Sign"] = base64.b64encode(signature).decode("ascii")
         try:
-            response = requests.post(URL, json=body, headers={"language": "2"},
-                                     timeout=(5, 25), allow_redirects=False)
+            response = requests.post(
+                URL, json=body, headers={"language": "2"}, timeout=(5, 25), allow_redirects=False
+            )
             if response.status_code != 200:
                 raise RuntimeError(f"ECO returned HTTP {response.status_code}")
             data = response.json(parse_float=Decimal)
@@ -45,12 +47,24 @@ def make_client():
     return get_page
 
 
-def lookup(fetch, name, low, high, max_pages=10):
-    if not name.strip() or not low.is_finite() or not high.is_finite() or not 0 <= low < high <= 1:
+def lookup(fetch, name, low, high, max_pages=10, *, include_ids=False):
+    plain = low is None and high is None
+    if not name.strip() or (
+        not plain
+        and (
+            low is None
+            or high is None
+            or not low.is_finite()
+            or not high.is_finite()
+            or not 0 <= low < high <= 1
+        )
+    ):
         raise ValueError("Use an exact market name and 0 <= low < high <= 1")
     if not 1 <= max_pages <= 50:
         raise ValueError("Choose 1 to 50 pages")
-    params = dict(GameId="730", HashName=name, PageSize=100, GoodRange=1, EndPaintWear=float(high))
+    params = dict(GameId="730", HashName=name, PageSize=100, GoodRange=1)
+    if not plain:
+        params["EndPaintWear"] = float(high)
     if low:
         params["StartPaintWear"] = float(low)
     seen, offers = set(), {}
@@ -71,16 +85,18 @@ def lookup(fetch, name, low, high, max_pages=10):
             seen.add(listing)
             if row["HashName"] != name:
                 continue
-            wear = Decimal(str(row["PaintWear"]))
+            wear = None if plain else Decimal(str(row["PaintWear"]))
             price = Decimal(str(row["SellingPrice"]))
-            if not wear.is_finite() or not price.is_finite() or price <= 0:
+            if (not plain and not wear.is_finite()) or not price.is_finite() or price <= 0:
                 raise RuntimeError("Invalid ECO quote")
-            if not (low <= wear < high or wear == high == 1):
+            if not plain and not (low <= wear < high or wear == high == 1):
                 continue
             asset = str(row.get("AssetId") or "0")
             identity = ("listing", listing) if asset == "0" else ("asset", asset)
             if identity not in offers or price < offers[identity]["price"]:
                 offers[identity] = dict(wear=wear, price=price, paint_index=row.get("PaintIndex"))
+                if include_ids:
+                    offers[identity].update(asset_id=asset, listing_id=listing)
         if len(seen) == total:
             break
         if not batch or len(seen) > total:
@@ -88,8 +104,15 @@ def lookup(fetch, name, low, high, max_pages=10):
     else:
         raise RuntimeError("Page limit reached. Narrow the interval or raise --max-pages")
     ordered = sorted(offers.values(), key=lambda row: (row["price"], row["wear"]))
-    return dict(market=name, as_of_utc=datetime.now(timezone.utc).isoformat(),
-                low=low, high=high, pages=page, matched=len(ordered), offers=ordered)
+    return dict(
+        market=name,
+        as_of_utc=datetime.now(timezone.utc).isoformat(),
+        low=low,
+        high=high,
+        pages=page,
+        matched=len(ordered),
+        offers=ordered,
+    )
 
 
 if __name__ == "__main__":
