@@ -17,6 +17,8 @@
 
 双击即可运行，无需安装 Python。填写自己的 ECO Partner ID，导入或粘贴 RSA 私钥，点击「一键自动配炉」。在自己的电脑上可点一次「加密保存授权」，下次打开会自动填入。需要删除时点「忘记授权」。保存使用 Windows 当前账户的 DPAPI，默认关闭。私钥仅用于本机签名，授权信息不写入报告。启动时展示虚构示例，可先离线试用。当前 EXE 未做 Windows 代码签名。
 
+**设置一次，下次接着配。** 桌面版自动恢复预算、费率、炉数、排序、收藏品、混池数和手套磨损上限。打开右侧「配炉助手」，发送「十粉上红，蛇噬和反冲，预算1500，费率1%，配2炉」，再发送「开始配炉」。结果出来后，可追问「哪组最稳」或「产物概率」。助手按本地中文指令工作，无需额外的 AI 密钥，对话不落盘。[查看支持的指令](docs/windows.md#从右侧聊天框配炉)
+
 ![ECO 炼金佬桌面版，离线演示数据](docs/desktop.png)
 
 ## 命令行试用
@@ -89,6 +91,6 @@ python -X utf8 -m unittest discover -s tests -v
 
 [Download the Windows x64 desktop app](https://github.com/XMLL-collab/ECO-lianjinlao/releases/latest/download/ECO-lianjinlao-Windows-x64.exe) or use the Python CLI. The desktop app has a Chinese interface and starts with fictional demo data. Provide your own ECO Partner ID and RSA key for live quotes. The executable is unsigned.
 
-ECO-lianjinlao searches five-input knife/glove and ten-input classified-to-covert trade-ups. Run the two `--demo` commands above with Python 3.10+ and open the local HTML files. The bundled prices are fictional. Use `--snapshot` with your own price bands or `--live` with a selected pool list and your own ECO credentials. Live mode queries asking prices and rechecks input listings. It cannot buy or trade items. The Windows app can optionally remember one ECO account using current-user DPAPI. See the [Windows guide](docs/windows.md) for storage and removal details.
+ECO-lianjinlao searches five-input knife/glove and ten-input classified-to-covert trade-ups. Run the two `--demo` commands above with Python 3.10+ and open the local HTML files. The bundled prices are fictional. Use `--snapshot` with your own price bands or `--live` with a selected pool list and your own ECO credentials. Live mode queries asking prices and rechecks input listings. It cannot buy or trade items. The Windows app restores your last recipe settings and supports a local Chinese command panel for search and comparison. It can optionally remember one ECO account using current-user DPAPI. See the [Windows guide](docs/windows.md) for storage and removal details.
 
 The solver enumerates small allocations and uses bounded Pareto frontiers for larger ones. Outcome probabilities are modeled by slot share and equal weights within each pool. Search is approximate and does not guarantee a profit. Preserve the existing `cs2-tradeup-ev` folder name when installing the skill. Independent community project under the MIT license.

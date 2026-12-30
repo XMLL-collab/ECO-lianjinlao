@@ -39,6 +39,8 @@ from design import (
 )
 import service as api
 from vault import CredentialStore, VaultError
+from preferences import Preferences, FIELDS
+from chat import Chat
 
 
 def packrow(parent, top=0, bottom=0):
@@ -172,7 +174,7 @@ class App:
         root.title("ECO 炼金佬    /    CS2 自动配炉")
         root.configure(bg=BASE)
         w, h = root.winfo_screenwidth(), root.winfo_screenheight()
-        width = min(px(1270), w - px(36))
+        width = min(px(1584), w - px(36))
         height = min(px(850), h - px(95))
         root.geometry(f"{width}x{height}+{max(0,(w-width)//2)}+{max(0,(h-height)//2-px(25))}")
         root.minsize(min(px(965), width), min(px(620), height))
@@ -180,8 +182,19 @@ class App:
         if icon.exists():
             root.iconbitmap(str(icon))
         ui.styles(root)
-        self.mode = "pink"
-        self.pools = {k: v.copy() for k, v in api.DEFAULTS.items()}
+        try:
+            path = self.store.path.with_name("preferences.json")
+        except VaultError:
+            path = None
+        self.preferences = Preferences(path)
+        restored = self.preferences.saved
+        self.mode = restored["mode"]
+        self.pools = {k: v.copy() for k, v in restored["pools"].items()}
+        self.save_timer = None
+        self.dirty = False
+        self.compact = False
+        self.result_settings = None
+        self.result_badge = None
         self.data = None
         self.running = False
         self.rows = []
@@ -191,23 +204,82 @@ class App:
         self.queue = queue.Queue()
         self.partner = tk.StringVar()
         self.private = tk.StringVar()
-        self.budget = tk.StringVar(value="2000")
-        self.fee = tk.StringVar(value="0")
-        self.sort = tk.StringVar(value=list(api.SORT)[0])
-        self.count = tk.StringVar(value="1")
-        self.mix = tk.StringVar(value="2")
-        self.limit = tk.StringVar(value="0.14999")
+        for field in FIELDS:
+            setattr(self, field, tk.StringVar(value=restored[field]))
         self.sidebar()
         self.content()
         self.restore_auth()
         self.partner.trace_add("write", self.auth_edited)
         self.private.trace_add("write", self.auth_edited)
-        self.set_mode("pink")
+        self.set_mode(self.mode)
+        self.chat = Chat(self)
+        self.chat.note.config(
+            text=self.preferences.note,
+            fg=GREEN if self.preferences.note.startswith(("已恢复", "参数自动")) else GOLD,
+        )
+        root.update_idletasks()
+        self.chat.set_visible(width >= px(1230))
+        root.bind("<Configure>", lambda e: self.layout() if e.widget is root else None, add="+")
+        for field in FIELDS:
+            getattr(self, field).trace_add("write", self.schedule_save)
         self.root.protocol("WM_DELETE_WINDOW", self.close)
         self.poll_timer = self.root.after(100, self.poll)
         self.preview_timer = self.root.after(
             180, lambda: self.start(True) if not self.data and not self.running else None
         )
+
+    def snapshot(self):
+        values = {k: getattr(self, k).get() for k in FIELDS}
+        return dict(**values, mode=self.mode, pools={k: v.copy() for k, v in self.pools.items()})
+
+    def schedule_save(self, *_):
+        if not hasattr(self, "chat"):
+            return
+        self.dirty = True
+        if self.save_timer is not None:
+            self.root.after_cancel(self.save_timer)
+        self.save_timer = self.root.after(400, self.flush_settings)
+        if self.data and self.result_badge and self.snapshot() == self.result_settings:
+            self.badge.config(**self.result_badge)
+        elif self.data and self.snapshot() != self.result_settings:
+            text = (
+                "上次演示 · 参数已变"
+                if self.data["source"] == "synthetic demo"
+                else "上次挂价 · 参数已变"
+            )
+            self.badge.config(text=text, fg=GOLD, bg="#fff0cc")
+
+    def flush_settings(self):
+        if self.save_timer is not None:
+            self.root.after_cancel(self.save_timer)
+            self.save_timer = None
+        if self.dirty:
+            self.preferences.save(self.snapshot())
+            self.chat.note.config(
+                text=self.preferences.note,
+                fg=GREEN if self.preferences.note.startswith(("参数已", "已恢复", "参数自动")) else GOLD,
+            )
+            self.dirty = False
+
+    def apply_settings(self, values):
+        for field in FIELDS:
+            getattr(self, field).set(values[field])
+        self.pools = {k: v.copy() for k, v in values["pools"].items()}
+        if self.mode != values["mode"]:
+            self.set_mode(values["mode"], preview=False)
+        else:
+            self.update_pools()
+        self.flush_settings()
+
+    def layout(self):
+        self.chat.layout()
+        width = self.root.winfo_width()
+        compact = width - (px(321) if self.chat.panel.winfo_manager() == "pack" else 0) < px(1190)
+        if self.compact != compact:
+            self.compact = compact
+            self.stats(self.rows[self.selected] if self.rows else None)
+            self.center.pack_configure(padx=px(13 if compact else 21))
+            self.set_plan_columns()
 
     def sidebar(self):
         rail = box(self.root, SIDE, width=px(316))
@@ -320,7 +392,7 @@ class App:
             result.append(col)
         return result
 
-    def set_mode(self, mode):
+    def set_mode(self, mode, preview=True):
         if self.running:
             return
         self.mode = mode
@@ -345,10 +417,16 @@ class App:
             self.data = None
             self.rows = []
             self.display(dict(mode=mode, source="synthetic demo", plan=[], alternatives=[], stats={}))
-            self.start(True)
+            if preview:
+                self.start(True)
+            else:
+                self.badge.config(text="等待配炉")
+                self.set_status("参数已更新，请开始配炉或运行离线演示。")
+                self.hint.config(text="当前模式已变更，等待新结果。")
 
     def update_pools(self):
         names = self.pools[self.mode]
+        self.schedule_save()
         self.pool_text.config(
             text="  ·  ".join(names[:5]) + (f"  等 {len(names)} 池" if len(names) > 5 else "")
         )
@@ -442,15 +520,17 @@ class App:
             self.set_status("请导入未加密的 PEM 或 Base64 私钥。")
 
     def content(self):
-        panel = box(self.root)
+        panel = self.center = box(self.root)
         panel.pack(side="left", fill="both", expand=True, padx=px(24), pady=px(18))
         head = packrow(panel, 0, 14)
-        self.heading = label(head, "配炉工作台", 23, INK, True)
+        self.heading = label(head, "配炉工作台", 21, INK, True)
         self.heading.pack(side="left")
         self.badge = label(head, "准备中", 12, GOLD, True, "#fff0cc")
         self.badge.config(anchor="center")
         self.badge.pack(side="left", padx=px(12), ipadx=px(10), ipady=px(4))
-        button(head, "关于", self.about, "plain").pack(side="right")
+        self.chat_btn = button(head, "配炉助手", lambda: self.chat.toggle(), "active", 13, 35)
+        self.chat_btn.pack(side="right")
+        button(head, "关于", self.about, "plain", 12).pack(side="right")
         self.export = button(head, "导出报告", self.save, "dark", 13, 35)
         self.export.pack(side="right", padx=px(4))
         self.export["state"] = "disabled"
@@ -467,17 +547,7 @@ class App:
             selectmode="browse",
             height=5,
         )
-        self.columns(
-            self.choices,
-            [
-                ("方案", 78),
-                ("配比", 270),
-                ("成本", 100),
-                ("期望差额", 94),
-                ("收益率", 82),
-                ("亏损概率", 90),
-            ],
-        )
+        self.set_plan_columns()
         self.choices.tag_configure("other", foreground=MUTED)
         self.attach(self.choices, picker)
         self.choices.bind("<<TreeviewSelect>>", self.choose)
@@ -507,6 +577,24 @@ class App:
         self.attach(self.detail, self.detailbox)
         self.stats(None)
         self.switch("inputs")
+
+    def set_plan_columns(self):
+        self.columns(
+            self.choices,
+            list(
+                zip(
+                    ("方案", "配比", "成本", "期望差额", "收益率", "亏损概率"),
+                    (66, 186, 76, 79, 66, 76) if self.compact else (78, 240, 98, 94, 82, 90),
+                )
+            ),
+        )
+        if self.data:
+            for j, row in enumerate(self.rows):
+                self.choices.set(str(j), "count", self.plan_title(row))
+
+    def plan_title(self, row):
+        text = title_counts(row)
+        return text.replace("  +  ", "+") if self.compact else text
 
     def columns(self, tree, options):
         for i, (col, (title, width)) in enumerate(zip(tree["columns"], options)):
@@ -555,7 +643,7 @@ class App:
         ):
             self.summary.columnconfigure(j, weight=1, uniform="stat")
             cell = box(self.summary)
-            cell.grid(row=0, column=j, sticky="ew", padx=px(12), pady=px(14))
+            cell.grid(row=0, column=j, sticky="ew", padx=px(6 if self.compact else 12), pady=px(14))
             label(cell, name, 13, MUTED).pack(fill="x")
             text = "—"
             color = INK
@@ -567,10 +655,13 @@ class App:
                     text = ("+" if value > 0 else "") + text
                 if j == 4:
                     color = GOLD
-            label(cell, text, 20 if len(text) < 11 else 16, color, True).pack(fill="x", pady=(px(5), 0))
+            label(cell, text, (16 if self.compact else 20) if len(text) < 11 else 13, color, True).pack(
+                fill="x", pady=(px(5), 0)
+            )
 
     def display(self, report):
         self.data = report
+        self.result_settings = self.snapshot()
         self.selected = 0
         demo = report["source"] == "synthetic demo"
         self.heading.config(
@@ -581,6 +672,7 @@ class App:
             fg=GOLD if demo else GREEN,
             bg="#fff0cc" if demo else "#d7f6ec",
         )
+        self.result_badge = {k: self.badge[k] for k in ("text", "fg", "bg")}
         self.rows = report["plan"] + report["alternatives"]
         self.export["state"] = "normal" if self.rows else "disabled"
         self.choices.delete(*self.choices.get_children())
@@ -595,7 +687,7 @@ class App:
                 iid=str(j),
                 values=(
                     text,
-                    title_counts(row),
+                    self.plan_title(row),
                     money(row["cost"]),
                     money(row["expected_profit"]),
                     row["roi_pct"] + "%",
@@ -777,6 +869,9 @@ class App:
         except api.UserError as exc:
             self.set_status(str(exc))
             return
+        self.flush_settings()
+        if not offline:
+            self.chat.pending = True
         self.running = True
         self.cancel.clear()
         self.started = time.monotonic()
@@ -805,6 +900,7 @@ class App:
             ),
             daemon=True,
         ).start()
+        return True
 
     def poll(self):
         try:
@@ -834,6 +930,7 @@ class App:
                         fg=GOLD,
                         bg="#fff0cc",
                     )
+                self.chat.complete(item[0] == "result" and not self.cancel.is_set())
         except queue.Empty:
             pass
         if self.running and not self.cancel.is_set():
@@ -843,6 +940,7 @@ class App:
 
     def close(self):
         self.cancel.set()
+        self.flush_settings()
         self.clear()
         self.root.after_cancel(self.poll_timer)
         self.root.after_cancel(self.preview_timer)
@@ -888,6 +986,17 @@ def self_test():
             app.forget_auth()
             if store.load() is not None or app.private.get() or app.partner.get():
                 return 7
+            app.chat.submit("五红刀套，选鲍伊，费率1%，预算1800，磨损0.13")
+            restored = Preferences(store.path.with_name("preferences.json")).saved
+            if (
+                restored["limit"] != "0.13"
+                or restored["pools"]["gold"][-1:] != ["鲍伊"]
+                or restored["budget"] != "1800"
+            ):
+                return 8
+            app.chat.submit("恢复默认参数")
+            if app.mode != "pink":
+                return 9
             return test_modes(app)
         finally:
             app.close()
@@ -896,8 +1005,7 @@ def self_test():
 def test_modes(app):
     root = app.root
     for mode in ("pink", "gold"):
-        if mode == "gold":
-            app.set_mode(mode)
+        app.chat.submit(("十粉上红" if mode == "pink" else "五红刀套") + "，离线演示")
         start = time.monotonic()
         while True:
             root.update()
@@ -908,8 +1016,9 @@ def test_modes(app):
             time.sleep(0.03)
         if not app.rows or not app.detail.get_children() or not app.choices.get_children():
             return 3
-        app.switch("outcomes")
-        if not app.values or "ECO-lianjinlao" not in api.page(app.data):
+        app.chat.submit("哪组最稳")
+        app.chat.submit("产物概率")
+        if app.tab != "outcomes" or not app.values or "ECO-lianjinlao" not in api.page(app.data):
             return 4
     return 0
 
