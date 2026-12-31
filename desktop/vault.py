@@ -58,8 +58,11 @@ def _dpapi(data, *, decrypt):
             release(dst.pbData)
 
 
-class CredentialStore:
-    """Keep one encrypted pair. Tests pass an isolated path, never the user's profile."""
+class EncryptedFile:
+    """One purpose-specific DPAPI record. Only ciphertext reaches disk."""
+
+    filename = "credentials.dpapi"
+    kind = "eco-credentials-v1"
 
     def __init__(self, path=None):
         self._path = path
@@ -71,9 +74,9 @@ class CredentialStore:
         base = Path(os.environ.get("LOCALAPPDATA", ""))
         if sys.platform != "win32" or not base.is_absolute():
             raise VaultError()
-        return base / "ECO-lianjinlao" / "credentials.dpapi"
+        return base / "ECO-lianjinlao" / self.filename
 
-    def load(self):
+    def read_record(self):
         try:
             with self.path.open("rb") as f:
                 encrypted = f.read(_MAX_BYTES + 1)
@@ -83,19 +86,16 @@ class CredentialStore:
             raise VaultError() from None
         try:
             record = json.loads(_dpapi(encrypted, decrypt=True))
-            if not isinstance(record, dict) or record.get("format") != "eco-credentials-v1":
+            if not isinstance(record, dict) or record.get("format") != self.kind:
                 raise VaultError()
-            partner, secret = record["partner"], record["secret"]
-            if not all(isinstance(v, str) and v.strip() for v in (partner, secret)):
-                raise VaultError()
-            return partner, secret
+            return record
         except (KeyError, OSError, ValueError, RecursionError):
             raise VaultError() from None
 
-    def save(self, partner, secret):
+    def write_record(self, **values):
         path = self.path
         try:
-            data = json.dumps({"format": "eco-credentials-v1", "partner": partner, "secret": secret})
+            data = json.dumps({"format": self.kind, **values})
             encrypted = _dpapi(data.encode("utf-8"), decrypt=False)
             path.parent.mkdir(parents=True, exist_ok=True)
             # Encrypt first. The temporary file must also contain only ciphertext.
@@ -116,3 +116,19 @@ class CredentialStore:
             self.path.unlink(missing_ok=True)
         except OSError:
             raise VaultError() from None
+
+
+class CredentialStore(EncryptedFile):
+    """Keep the original v1 ECO record compatible across upgrades."""
+
+    def load(self):
+        record = self.read_record()
+        if record is None:
+            return None
+        pair = record.get("partner"), record.get("secret")
+        if not all(isinstance(v, str) and v.strip() for v in pair):
+            raise VaultError()
+        return pair
+
+    def save(self, partner, secret):
+        self.write_record(partner=partner, secret=secret)

@@ -870,6 +870,7 @@ class App:
             self.set_status(str(exc))
             return
         self.flush_settings()
+        self.chat.ai.dismiss()
         if not offline:
             self.chat.pending = True
         self.running = True
@@ -997,6 +998,18 @@ def self_test():
             app.chat.submit("恢复默认参数")
             if app.mode != "pink":
                 return 9
+            import model_api
+
+            config = model_api.configure("https://example.invalid/v1", "sample-test-only", "local-smoke")
+            app.chat.ai.store.save(config)
+            if app.chat.ai.store.load() != config:
+                return 10
+            app.chat.ai.store.forget()
+            _, op, proposed = model_api.decode(
+                '{"reply":"试算","action":"live","changes":{"budget":1666}}', app.snapshot()
+            )
+            if op != "live" or proposed["budget"] != "1666":
+                return 11
             return test_modes(app)
         finally:
             app.close()

@@ -1,10 +1,12 @@
-"""Docked, local-only recipe conversation. No credentials or transcript persistence."""
+"""Docked recipe conversation. Optional model service, no transcript persistence."""
 
 import tkinter as tk
 from tkinter import ttk
 from fractions import Fraction
 
 import commands
+import model_api as model
+from model_ui import Assistant
 import service as api
 from design import box, button, label, px, font, BASE, INK, PAPER, GREEN, MUTED, LINE
 
@@ -23,15 +25,18 @@ class Chat:
         self.visible = False
         self.pending = False
         self.frames = []
+        self.ai = Assistant(self)
         self.panel = box(app.root, PAPER, width=px(321))
         self.panel.pack_propagate(False)
         head = box(self.panel)
         head.pack(fill="x", padx=px(16), pady=(px(19), px(12)))
         label(head, "配炉助手", 18, INK, True).pack(side="left")
-        label(head, "本地指令", 11, GREEN, True, MINT).pack(
-            side="left", padx=px(9), ipadx=px(6), ipady=px(3)
-        )
+        self.badge = label(head, "本地指令", 11, GREEN, True, MINT)
+        self.badge.pack(side="left", padx=px(7), ipadx=px(5), ipady=px(3))
         button(head, "收起", self.toggle, "white", 12, 27).pack(side="right")
+        button(head, "模型设置", self.ai.settings, "active", 12, 27).pack(side="right")
+        self.provider = label(self.panel, "", 12, MUTED)
+        self.provider.pack(fill="x", padx=px(16), pady=(0, px(10)))
         box(self.panel, LINE, height=px(1)).pack(fill="x")
         self.note = label(self.panel, "", 12, GREEN, False, PAPER)
         self.note.pack(side="bottom", fill="x", padx=px(16), pady=(px(7), px(14)))
@@ -149,11 +154,19 @@ class Chat:
             self.panel.pack(side="right", fill="y", before=self.app.center)
 
     def clear(self):
+        self.ai.reset()
+        self.input.delete("1.0", "end")
         for frame in self.frames:
             frame.destroy()
         self.frames.clear()
-        self.say("想配什么炉？告诉我预算、费率和选池，我会同步到左侧。发送「开始配炉」后再查询 ECO。")
-        self.say("试试这样说\n十粉上红，选蛇噬和反冲，预算 1500，费率 1%，配 2 炉")
+        if self.ai.enabled:
+            self.say(
+                "可以自由描述目标，我会结合当前方案分析。点击「按此配炉」才会执行模型建议的实时查询。"
+            )
+            self.say("例如，预算不变，把收益率和亏损概率一起考虑，你更推荐哪组？")
+        else:
+            self.say("想配什么炉？告诉我预算、费率和选池。打开「模型设置」可接入自己的大模型。")
+            self.say("试试这样说\n十粉上红，选蛇噬和反冲，预算 1500，费率 1%，配 2 炉")
         self.say("当前参数\n" + commands.summary(self.app.snapshot()))
 
     def say(self, text, user=False):
@@ -164,7 +177,7 @@ class Chat:
             anchor="e" if user else "w", pady=(0, px(4))
         )
         bubble = box(frame, MINT if user else "#f1f5f9")
-        bubble.pack(side=side)
+        bubble.pack(anchor="e" if user else "w")
         label(bubble, text, 13, INK, wraplength=px(239), justify="left").pack(padx=px(11), pady=px(10))
         self.frames.append(frame)
         if len(self.frames) > 60:
@@ -181,24 +194,54 @@ class Chat:
 
     def paste(self, event):
         try:
-            if commands.sensitive(self.app.root.clipboard_get()):
+            if not self.is_safe(self.app.root.clipboard_get()):
                 self.say("这里仅输入配炉指令。请在左侧授权区导入私钥。")
                 return "break"
         except tk.TclError:
             return "break"
 
+    def is_safe(self, text):
+        return model.safe_message(text, self.ai.config, self.app.partner.get(), self.app.private.get())
+
     def submit(self, message=None):
+        typed = message is None
         if message is None:
             message = self.input.get("1.0", "end-1c").strip()
             self.input.delete("1.0", "end")
         if not message:
             return
-        if commands.sensitive(message) or len(message) > 180:
-            self.say("请只输入简短的配炉要求，授权信息请填在左侧。")
-            return
+        if not self.is_safe(message):
+            return self.say("请勿在对话中输入授权或密钥，请使用对应的设置区。")
+        if len(message) > (2000 if self.ai.enabled else 180):
+            return self.say("消息太长，请分段发送。")
+        if self.ai.busy:
+            if message in ("停止", "取消", "取消配炉"):
+                return self.ai.stop()
+            if message == "清空对话":
+                return self.clear()
+            if typed:
+                self.input.insert("1.0", message)
+            return self.say("正在等待模型，请稍候或点「停止等待」。")
         self.say(message, True)
         app = self.app
         try:
+            if (
+                typed
+                and self.ai.enabled
+                and message
+                not in (
+                    "帮助",
+                    "清空对话",
+                    "取消配炉",
+                    "取消",
+                    "停止",
+                    "当前参数",
+                    "恢复默认参数",
+                    "开始配炉",
+                    "离线演示",
+                )
+            ):
+                return self.ai.ask(message)
             op, values = commands.parse(message, app.snapshot())
             if op == "help":
                 return self.say(HELP)
@@ -207,6 +250,7 @@ class Chat:
             if op == "settings":
                 return self.say(commands.summary(values))
             if op == "cancel":
+                self.ai.dismiss()
                 if app.running:
                     app.start(False)
                     return self.say("已请求取消，当前请求结束后停止。")
@@ -214,27 +258,33 @@ class Chat:
             if app.running:
                 return self.say("正在配炉，请稍候。发送「取消配炉」可以停止。")
             if op in ("edit", "reset", "live", "demo"):
-                app.apply_settings(values)
-                if op in ("edit", "reset"):
-                    return self.say(
-                        ("已恢复默认参数" if op == "reset" else "已更新参数")
-                        + "\n"
-                        + commands.summary(values)
-                        + "\n发送「开始配炉」查实时行情。"
-                    )
-                if app.start(op == "demo"):
-                    self.pending = True
-                    self.say(
-                        "正在用固定示例池和虚构报价试算。"
-                        if op == "demo"
-                        else "已开始查询 ECO 挂价。\n" + commands.summary(values)
-                    )
-                else:
-                    self.say(app.status["text"])
-                return
+                if op == "live" and self.ai.proposal:
+                    return self.ai.confirm(True)
+                return self.execute(op, values)
             self.show_result(op)
         except api.UserError as exc:
             self.say(str(exc))
+
+    def execute(self, op, values):
+        self.ai.dismiss()
+        app = self.app
+        app.apply_settings(values)
+        if op in ("edit", "reset"):
+            return self.say(
+                ("已恢复默认参数" if op == "reset" else "已更新参数")
+                + "\n"
+                + commands.summary(values)
+                + "\n发送「开始配炉」查实时行情。"
+            )
+        if app.start(op == "demo"):
+            self.pending = True
+            self.say(
+                "正在用固定示例池和虚构报价试算。"
+                if op == "demo"
+                else "已开始查询 ECO 挂价。\n" + commands.summary(values)
+            )
+        else:
+            self.say(app.status["text"])
 
     def show_result(self, op):
         app = self.app
